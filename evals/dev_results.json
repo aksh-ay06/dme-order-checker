@@ -1,0 +1,2439 @@
+[
+ {
+  "strategy": "read-haiku",
+  "orders": 48,
+  "gaps": 57,
+  "gaps_found": 55,
+  "false_alarms": 2,
+  "exact_orders": 45,
+  "incomplete_orders": 35,
+  "wrongly_cleared": 1,
+  "complete_orders": 13,
+  "wrongly_held": 0,
+  "cost_per_order": 0.0013417791666666668,
+  "median_seconds": 5.42,
+  "rows": [
+   {
+    "id": "dev-000",
+    "want": [
+     "cgm_need",
+     "practitioner_id",
+     "same_patient"
+    ],
+    "got": [
+     "cgm_need",
+     "practitioner_id",
+     "same_patient"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "oral",
+     "heavy fax"
+    ],
+    "cost": 0.0016881749999999999,
+    "seconds": 13.67
+   },
+   {
+    "id": "dev-001",
+    "want": [
+     "signature"
+    ],
+    "got": [
+     "same_patient",
+     "signature"
+    ],
+    "missed": [],
+    "extra": [
+     "same_patient"
+    ],
+    "notes": [
+     "ok mild with symptoms",
+     "signature stamp"
+    ],
+    "cost": 0.001878475,
+    "seconds": 13.07
+   },
+   {
+    "id": "dev-002",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "rest"
+    ],
+    "cost": 0.001797475,
+    "seconds": 12.38
+   },
+   {
+    "id": "dev-003",
+    "want": [
+     "cgm_need"
+    ],
+    "got": [
+     "cgm_need"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "oral"
+    ],
+    "cost": 0.001554675,
+    "seconds": 12.16
+   },
+   {
+    "id": "dev-004",
+    "want": [
+     "same_patient"
+    ],
+    "got": [
+     "same_patient"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok mild with symptoms"
+    ],
+    "cost": 0.0018534749999999998,
+    "seconds": 13.23
+   },
+   {
+    "id": "dev-005",
+    "want": [
+     "item",
+     "practitioner_id"
+    ],
+    "got": [
+     "item",
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mbi_only",
+     "border_ok"
+    ],
+    "cost": 0.001821475,
+    "seconds": 12.87
+   },
+   {
+    "id": "dev-006",
+    "want": [
+     "order_date"
+    ],
+    "got": [
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "ok insulin",
+     "heavy fax"
+    ],
+    "cost": 0.001481675,
+    "seconds": 12.01
+   },
+   {
+    "id": "dev-007",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [],
+    "cost": 0.001867475,
+    "seconds": 12.86
+   },
+   {
+    "id": "dev-008",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest"
+    ],
+    "cost": 0.0014346100000000002,
+    "seconds": 6.0
+   },
+   {
+    "id": "dev-009",
+    "want": [
+     "practitioner_id"
+    ],
+    "got": [
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mbi_only",
+     "ok insulin"
+    ],
+    "cost": 0.00113981,
+    "seconds": 5.12
+   },
+   {
+    "id": "dev-010",
+    "want": [
+     "cpap_eval",
+     "patient_id",
+     "signature"
+    ],
+    "got": [
+     "cpap_eval",
+     "patient_id",
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "signature on_file"
+    ],
+    "cost": 0.0013496100000000002,
+    "seconds": 4.78
+   },
+   {
+    "id": "dev-011",
+    "want": [
+     "oxy_test"
+    ],
+    "got": [
+     "oxy_test"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "too_high"
+    ],
+    "cost": 0.0013521100000000001,
+    "seconds": 5.25
+   },
+   {
+    "id": "dev-012",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mbi_only",
+     "ok insulin"
+    ],
+    "cost": 0.00109331,
+    "seconds": 4.56
+   },
+   {
+    "id": "dev-013",
+    "want": [
+     "cpap_eval",
+     "practitioner_id",
+     "same_patient"
+    ],
+    "got": [
+     "cpap_eval",
+     "practitioner_id",
+     "same_patient"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [],
+    "cost": 0.0014036100000000002,
+    "seconds": 5.77
+   },
+   {
+    "id": "dev-014",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "exercise_ok",
+     "heavy fax"
+    ],
+    "cost": 0.00155461,
+    "seconds": 6.65
+   },
+   {
+    "id": "dev-015",
+    "want": [
+     "order_date"
+    ],
+    "got": [
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok insulin"
+    ],
+    "cost": 0.00119731,
+    "seconds": 5.54
+   },
+   {
+    "id": "dev-016",
+    "want": [
+     "same_patient",
+     "signature"
+    ],
+    "got": [
+     "same_patient",
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok mild with symptoms",
+     "signature on_file",
+     "heavy fax"
+    ],
+    "cost": 0.00143361,
+    "seconds": 5.94
+   },
+   {
+    "id": "dev-017",
+    "want": [
+     "signature"
+    ],
+    "got": [
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "rest",
+     "signature on_file",
+     "heavy fax"
+    ],
+    "cost": 0.00144011,
+    "seconds": 5.68
+   },
+   {
+    "id": "dev-018",
+    "want": [
+     "order_date"
+    ],
+    "got": [
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok insulin"
+    ],
+    "cost": 0.00115131,
+    "seconds": 5.16
+   },
+   {
+    "id": "dev-019",
+    "want": [
+     "cpap_study"
+    ],
+    "got": [
+     "cpap_study"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "few_events",
+     "heavy fax"
+    ],
+    "cost": 0.0014196100000000002,
+    "seconds": 5.77
+   },
+   {
+    "id": "dev-020",
+    "want": [
+     "order_date",
+     "oxy_tester",
+     "same_patient"
+    ],
+    "got": [
+     "order_date",
+     "oxy_tester",
+     "same_patient"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest"
+    ],
+    "cost": 0.00143511,
+    "seconds": 5.64
+   },
+   {
+    "id": "dev-021",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok insulin"
+    ],
+    "cost": 0.00079481,
+    "seconds": 2.38
+   },
+   {
+    "id": "dev-022",
+    "want": [
+     "order_date"
+    ],
+    "got": [
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [],
+    "cost": 0.00136461,
+    "seconds": 5.42
+   },
+   {
+    "id": "dev-023",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "exercise_ok"
+    ],
+    "cost": 0.0015211100000000002,
+    "seconds": 5.98
+   },
+   {
+    "id": "dev-024",
+    "want": [
+     "cgm_diabetes"
+    ],
+    "got": [
+     "cgm_diabetes"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "prediabetes"
+    ],
+    "cost": 0.00115281,
+    "seconds": 5.55
+   },
+   {
+    "id": "dev-025",
+    "want": [
+     "cpap_study",
+     "patient_id"
+    ],
+    "got": [
+     "cpap_study",
+     "patient_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "few_events",
+     "heavy fax"
+    ],
+    "cost": 0.0012626100000000002,
+    "seconds": 4.69
+   },
+   {
+    "id": "dev-026",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "border_ok",
+     "heavy fax"
+    ],
+    "cost": 0.0015096100000000002,
+    "seconds": 6.46
+   },
+   {
+    "id": "dev-027",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok lows"
+    ],
+    "cost": 0.00120781,
+    "seconds": 5.27
+   },
+   {
+    "id": "dev-028",
+    "want": [
+     "cpap_eval",
+     "item"
+    ],
+    "got": [],
+    "missed": [
+     "cpap_eval",
+     "item"
+    ],
+    "extra": [],
+    "notes": [
+     "heavy fax"
+    ],
+    "cost": 0.0015596100000000001,
+    "seconds": 6.96
+   },
+   {
+    "id": "dev-029",
+    "want": [
+     "oxy_test",
+     "signature"
+    ],
+    "got": [
+     "oxy_test",
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "border_no_cond",
+     "signature on_file"
+    ],
+    "cost": 0.00130411,
+    "seconds": 4.73
+   },
+   {
+    "id": "dev-030",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "ok severe"
+    ],
+    "cost": 0.00118831,
+    "seconds": 5.19
+   },
+   {
+    "id": "dev-031",
+    "want": [
+     "item"
+    ],
+    "got": [
+     "item"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mbi_only",
+     "ok mild with symptoms"
+    ],
+    "cost": 0.0012516100000000002,
+    "seconds": 4.61
+   },
+   {
+    "id": "dev-032",
+    "want": [
+     "oxy_test",
+     "practitioner_id"
+    ],
+    "got": [
+     "oxy_test",
+     "patient_id",
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [
+     "patient_id"
+    ],
+    "notes": [
+     "mbi_only",
+     "exercise_partial"
+    ],
+    "cost": 0.0010256100000000002,
+    "seconds": 2.57
+   },
+   {
+    "id": "dev-033",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "ok insulin"
+    ],
+    "cost": 0.0008108099999999999,
+    "seconds": 2.48
+   },
+   {
+    "id": "dev-034",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [],
+    "cost": 0.00135161,
+    "seconds": 5.15
+   },
+   {
+    "id": "dev-035",
+    "want": [
+     "item",
+     "signature"
+    ],
+    "got": [
+     "item",
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "exercise_ok",
+     "signature stamp"
+    ],
+    "cost": 0.00134811,
+    "seconds": 5.08
+   },
+   {
+    "id": "dev-036",
+    "want": [
+     "patient_id",
+     "practitioner_id"
+    ],
+    "got": [
+     "patient_id",
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok severe"
+    ],
+    "cost": 0.00118431,
+    "seconds": 5.4
+   },
+   {
+    "id": "dev-037",
+    "want": [
+     "cpap_eval",
+     "cpap_study",
+     "patient_id"
+    ],
+    "got": [
+     "cpap_eval",
+     "cpap_study",
+     "patient_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "few_events"
+    ],
+    "cost": 0.0012656100000000001,
+    "seconds": 4.64
+   },
+   {
+    "id": "dev-038",
+    "want": [
+     "order_date"
+    ],
+    "got": [
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "rest"
+    ],
+    "cost": 0.00131061,
+    "seconds": 4.96
+   },
+   {
+    "id": "dev-039",
+    "want": [
+     "order_date",
+     "same_patient"
+    ],
+    "got": [
+     "order_date",
+     "same_patient"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok insulin"
+    ],
+    "cost": 0.00109681,
+    "seconds": 4.9
+   },
+   {
+    "id": "dev-040",
+    "want": [
+     "patient_id"
+    ],
+    "got": [
+     "patient_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only"
+    ],
+    "cost": 0.00129311,
+    "seconds": 5.18
+   },
+   {
+    "id": "dev-041",
+    "want": [
+     "oxy_test"
+    ],
+    "got": [
+     "oxy_test"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "border_no_cond"
+    ],
+    "cost": 0.0014276100000000002,
+    "seconds": 5.56
+   },
+   {
+    "id": "dev-042",
+    "want": [
+     "cgm_diabetes"
+    ],
+    "got": [
+     "cgm_diabetes"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "prediabetes"
+    ],
+    "cost": 0.0012138099999999998,
+    "seconds": 5.78
+   },
+   {
+    "id": "dev-043",
+    "want": [
+     "cpap_eval",
+     "item",
+     "patient_id"
+    ],
+    "got": [
+     "cpap_eval",
+     "item",
+     "patient_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok mild with symptoms"
+    ],
+    "cost": 0.0013116100000000002,
+    "seconds": 5.03
+   },
+   {
+    "id": "dev-044",
+    "want": [
+     "signature"
+    ],
+    "got": [
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mbi_only",
+     "rest",
+     "signature stamp"
+    ],
+    "cost": 0.0015306100000000002,
+    "seconds": 6.55
+   },
+   {
+    "id": "dev-045",
+    "want": [
+     "cgm_need",
+     "cgm_visit"
+    ],
+    "got": [
+     "cgm_need",
+     "cgm_visit"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "oral"
+    ],
+    "cost": 0.0007798099999999999,
+    "seconds": 2.6
+   },
+   {
+    "id": "dev-046",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [],
+    "cost": 0.00097861,
+    "seconds": 2.51
+   },
+   {
+    "id": "dev-047",
+    "want": [
+     "order_date"
+    ],
+    "got": [
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest"
+    ],
+    "cost": 0.00101211,
+    "seconds": 2.57
+   }
+  ]
+ },
+ {
+  "strategy": "judge-haiku",
+  "orders": 48,
+  "gaps": 57,
+  "gaps_found": 54,
+  "false_alarms": 10,
+  "exact_orders": 38,
+  "incomplete_orders": 35,
+  "wrongly_cleared": 0,
+  "complete_orders": 13,
+  "wrongly_held": 1,
+  "cost_per_order": 0.0007873104166666667,
+  "median_seconds": 2.1,
+  "rows": [
+   {
+    "id": "dev-000",
+    "want": [
+     "cgm_need",
+     "practitioner_id",
+     "same_patient"
+    ],
+    "got": [
+     "cgm_diabetes",
+     "cgm_need",
+     "cgm_visit",
+     "practitioner_id",
+     "same_patient"
+    ],
+    "missed": [],
+    "extra": [
+     "cgm_diabetes",
+     "cgm_visit"
+    ],
+    "notes": [
+     "oral",
+     "heavy fax"
+    ],
+    "cost": 0.000969425,
+    "seconds": 4.26
+   },
+   {
+    "id": "dev-001",
+    "want": [
+     "signature"
+    ],
+    "got": [
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok mild with symptoms",
+     "signature stamp"
+    ],
+    "cost": 0.000978725,
+    "seconds": 2.6
+   },
+   {
+    "id": "dev-002",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "rest"
+    ],
+    "cost": 0.000965225,
+    "seconds": 2.4
+   },
+   {
+    "id": "dev-003",
+    "want": [
+     "cgm_need"
+    ],
+    "got": [
+     "cgm_need"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "oral"
+    ],
+    "cost": 0.000774925,
+    "seconds": 2.46
+   },
+   {
+    "id": "dev-004",
+    "want": [
+     "same_patient"
+    ],
+    "got": [
+     "same_patient"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok mild with symptoms"
+    ],
+    "cost": 0.000985725,
+    "seconds": 2.54
+   },
+   {
+    "id": "dev-005",
+    "want": [
+     "item",
+     "practitioner_id"
+    ],
+    "got": [
+     "item",
+     "oxy_test",
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [
+     "oxy_test"
+    ],
+    "notes": [
+     "mbi_only",
+     "border_ok"
+    ],
+    "cost": 0.001098225,
+    "seconds": 3.78
+   },
+   {
+    "id": "dev-006",
+    "want": [
+     "order_date"
+    ],
+    "got": [
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "ok insulin",
+     "heavy fax"
+    ],
+    "cost": 0.000679425,
+    "seconds": 1.85
+   },
+   {
+    "id": "dev-007",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [],
+    "cost": 0.000894225,
+    "seconds": 1.84
+   },
+   {
+    "id": "dev-008",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest"
+    ],
+    "cost": 0.00080971,
+    "seconds": 2.01
+   },
+   {
+    "id": "dev-009",
+    "want": [
+     "practitioner_id"
+    ],
+    "got": [
+     "practitioner_id",
+     "same_patient"
+    ],
+    "missed": [],
+    "extra": [
+     "same_patient"
+    ],
+    "notes": [
+     "mbi_only",
+     "ok insulin"
+    ],
+    "cost": 0.00068391,
+    "seconds": 2.8
+   },
+   {
+    "id": "dev-010",
+    "want": [
+     "cpap_eval",
+     "patient_id",
+     "signature"
+    ],
+    "got": [
+     "cpap_eval",
+     "patient_id",
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "signature on_file"
+    ],
+    "cost": 0.00097371,
+    "seconds": 3.33
+   },
+   {
+    "id": "dev-011",
+    "want": [
+     "oxy_test"
+    ],
+    "got": [
+     "oxy_test"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "too_high"
+    ],
+    "cost": 0.0007912100000000001,
+    "seconds": 1.63
+   },
+   {
+    "id": "dev-012",
+    "want": [],
+    "got": [
+     "same_patient"
+    ],
+    "missed": [],
+    "extra": [
+     "same_patient"
+    ],
+    "notes": [
+     "mbi_only",
+     "ok insulin"
+    ],
+    "cost": 0.0006849100000000001,
+    "seconds": 2.83
+   },
+   {
+    "id": "dev-013",
+    "want": [
+     "cpap_eval",
+     "practitioner_id",
+     "same_patient"
+    ],
+    "got": [
+     "cpap_eval",
+     "practitioner_id",
+     "same_patient"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [],
+    "cost": 0.00082821,
+    "seconds": 1.98
+   },
+   {
+    "id": "dev-014",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "exercise_ok",
+     "heavy fax"
+    ],
+    "cost": 0.00082471,
+    "seconds": 2.1
+   },
+   {
+    "id": "dev-015",
+    "want": [
+     "order_date"
+    ],
+    "got": [
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok insulin"
+    ],
+    "cost": 0.00045841,
+    "seconds": 0.79
+   },
+   {
+    "id": "dev-016",
+    "want": [
+     "same_patient",
+     "signature"
+    ],
+    "got": [
+     "cpap_eval",
+     "cpap_study",
+     "same_patient",
+     "signature"
+    ],
+    "missed": [],
+    "extra": [
+     "cpap_eval",
+     "cpap_study"
+    ],
+    "notes": [
+     "ok mild with symptoms",
+     "signature on_file",
+     "heavy fax"
+    ],
+    "cost": 0.00098371,
+    "seconds": 3.6
+   },
+   {
+    "id": "dev-017",
+    "want": [
+     "signature"
+    ],
+    "got": [
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "rest",
+     "signature on_file",
+     "heavy fax"
+    ],
+    "cost": 0.00088221,
+    "seconds": 2.83
+   },
+   {
+    "id": "dev-018",
+    "want": [
+     "order_date"
+    ],
+    "got": [
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok insulin"
+    ],
+    "cost": 0.00045641000000000003,
+    "seconds": 0.7
+   },
+   {
+    "id": "dev-019",
+    "want": [
+     "cpap_study"
+    ],
+    "got": [
+     "cpap_study"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "few_events",
+     "heavy fax"
+    ],
+    "cost": 0.00077921,
+    "seconds": 1.68
+   },
+   {
+    "id": "dev-020",
+    "want": [
+     "order_date",
+     "oxy_tester",
+     "same_patient"
+    ],
+    "got": [
+     "order_date"
+    ],
+    "missed": [
+     "oxy_tester",
+     "same_patient"
+    ],
+    "extra": [],
+    "notes": [
+     "rest"
+    ],
+    "cost": 0.0007242100000000001,
+    "seconds": 1.3
+   },
+   {
+    "id": "dev-021",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok insulin"
+    ],
+    "cost": 0.0005474100000000001,
+    "seconds": 1.72
+   },
+   {
+    "id": "dev-022",
+    "want": [
+     "order_date"
+    ],
+    "got": [
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [],
+    "cost": 0.00070971,
+    "seconds": 1.23
+   },
+   {
+    "id": "dev-023",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "exercise_ok"
+    ],
+    "cost": 0.0007967100000000001,
+    "seconds": 1.62
+   },
+   {
+    "id": "dev-024",
+    "want": [
+     "cgm_diabetes"
+    ],
+    "got": [
+     "cgm_diabetes"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "prediabetes"
+    ],
+    "cost": 0.0005879100000000001,
+    "seconds": 1.77
+   },
+   {
+    "id": "dev-025",
+    "want": [
+     "cpap_study",
+     "patient_id"
+    ],
+    "got": [
+     "cpap_study",
+     "patient_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "few_events",
+     "heavy fax"
+    ],
+    "cost": 0.00098671,
+    "seconds": 3.53
+   },
+   {
+    "id": "dev-026",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "border_ok",
+     "heavy fax"
+    ],
+    "cost": 0.0008442100000000001,
+    "seconds": 2.2
+   },
+   {
+    "id": "dev-027",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok lows"
+    ],
+    "cost": 0.0005719100000000001,
+    "seconds": 1.59
+   },
+   {
+    "id": "dev-028",
+    "want": [
+     "cpap_eval",
+     "item"
+    ],
+    "got": [
+     "cpap_eval",
+     "item"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "heavy fax"
+    ],
+    "cost": 0.0007992100000000001,
+    "seconds": 1.94
+   },
+   {
+    "id": "dev-029",
+    "want": [
+     "oxy_test",
+     "signature"
+    ],
+    "got": [
+     "oxy_test",
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "border_no_cond",
+     "signature on_file"
+    ],
+    "cost": 0.0009062100000000001,
+    "seconds": 2.89
+   },
+   {
+    "id": "dev-030",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "ok severe"
+    ],
+    "cost": 0.0006029100000000001,
+    "seconds": 1.75
+   },
+   {
+    "id": "dev-031",
+    "want": [
+     "item"
+    ],
+    "got": [
+     "item",
+     "same_patient"
+    ],
+    "missed": [],
+    "extra": [
+     "same_patient"
+    ],
+    "notes": [
+     "mbi_only",
+     "ok mild with symptoms"
+    ],
+    "cost": 0.0009192100000000001,
+    "seconds": 2.86
+   },
+   {
+    "id": "dev-032",
+    "want": [
+     "oxy_test",
+     "practitioner_id"
+    ],
+    "got": [
+     "oxy_test",
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mbi_only",
+     "exercise_partial"
+    ],
+    "cost": 0.0009282100000000001,
+    "seconds": 3.03
+   },
+   {
+    "id": "dev-033",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "ok insulin"
+    ],
+    "cost": 0.0005479100000000001,
+    "seconds": 1.47
+   },
+   {
+    "id": "dev-034",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [],
+    "cost": 0.00076221,
+    "seconds": 1.42
+   },
+   {
+    "id": "dev-035",
+    "want": [
+     "item",
+     "signature"
+    ],
+    "got": [
+     "item",
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "exercise_ok",
+     "signature stamp"
+    ],
+    "cost": 0.00077521,
+    "seconds": 1.58
+   },
+   {
+    "id": "dev-036",
+    "want": [
+     "patient_id",
+     "practitioner_id"
+    ],
+    "got": [
+     "patient_id",
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok severe"
+    ],
+    "cost": 0.0006939100000000001,
+    "seconds": 2.66
+   },
+   {
+    "id": "dev-037",
+    "want": [
+     "cpap_eval",
+     "cpap_study",
+     "patient_id"
+    ],
+    "got": [
+     "cpap_eval",
+     "cpap_study",
+     "patient_id",
+     "same_patient"
+    ],
+    "missed": [],
+    "extra": [
+     "same_patient"
+    ],
+    "notes": [
+     "few_events"
+    ],
+    "cost": 0.00097921,
+    "seconds": 3.41
+   },
+   {
+    "id": "dev-038",
+    "want": [
+     "order_date"
+    ],
+    "got": [
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "rest"
+    ],
+    "cost": 0.00067871,
+    "seconds": 0.87
+   },
+   {
+    "id": "dev-039",
+    "want": [
+     "order_date",
+     "same_patient"
+    ],
+    "got": [
+     "order_date"
+    ],
+    "missed": [
+     "same_patient"
+    ],
+    "extra": [],
+    "notes": [
+     "ok insulin"
+    ],
+    "cost": 0.00052641,
+    "seconds": 1.42
+   },
+   {
+    "id": "dev-040",
+    "want": [
+     "patient_id"
+    ],
+    "got": [
+     "patient_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only"
+    ],
+    "cost": 0.00089771,
+    "seconds": 2.86
+   },
+   {
+    "id": "dev-041",
+    "want": [
+     "oxy_test"
+    ],
+    "got": [
+     "oxy_test"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "border_no_cond"
+    ],
+    "cost": 0.0008662100000000001,
+    "seconds": 2.53
+   },
+   {
+    "id": "dev-042",
+    "want": [
+     "cgm_diabetes"
+    ],
+    "got": [
+     "cgm_diabetes"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "prediabetes"
+    ],
+    "cost": 0.0005829100000000001,
+    "seconds": 1.57
+   },
+   {
+    "id": "dev-043",
+    "want": [
+     "cpap_eval",
+     "item",
+     "patient_id"
+    ],
+    "got": [
+     "cpap_eval",
+     "item",
+     "patient_id",
+     "same_patient"
+    ],
+    "missed": [],
+    "extra": [
+     "same_patient"
+    ],
+    "notes": [
+     "ok mild with symptoms"
+    ],
+    "cost": 0.00101021,
+    "seconds": 3.74
+   },
+   {
+    "id": "dev-044",
+    "want": [
+     "signature"
+    ],
+    "got": [
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mbi_only",
+     "rest",
+     "signature stamp"
+    ],
+    "cost": 0.00088121,
+    "seconds": 2.47
+   },
+   {
+    "id": "dev-045",
+    "want": [
+     "cgm_need",
+     "cgm_visit"
+    ],
+    "got": [
+     "cgm_need",
+     "cgm_visit"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "oral"
+    ],
+    "cost": 0.0005959100000000001,
+    "seconds": 1.59
+   },
+   {
+    "id": "dev-046",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [],
+    "cost": 0.00073821,
+    "seconds": 1.49
+   },
+   {
+    "id": "dev-047",
+    "want": [
+     "order_date"
+    ],
+    "got": [
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest"
+    ],
+    "cost": 0.00082821,
+    "seconds": 2.17
+   }
+  ]
+ },
+ {
+  "strategy": "confirm-sonnet",
+  "orders": 48,
+  "gaps": 57,
+  "gaps_found": 57,
+  "false_alarms": 2,
+  "exact_orders": 46,
+  "incomplete_orders": 35,
+  "wrongly_cleared": 0,
+  "complete_orders": 13,
+  "wrongly_held": 0,
+  "cost_per_order": 0.008125916666666667,
+  "median_seconds": 5.77,
+  "rows": [
+   {
+    "id": "dev-000",
+    "want": [
+     "cgm_need",
+     "practitioner_id",
+     "same_patient"
+    ],
+    "got": [
+     "cgm_need",
+     "practitioner_id",
+     "same_patient"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "oral",
+     "heavy fax"
+    ],
+    "cost": 0.0016881749999999999,
+    "seconds": 13.67
+   },
+   {
+    "id": "dev-001",
+    "want": [
+     "signature"
+    ],
+    "got": [
+     "same_patient",
+     "signature"
+    ],
+    "missed": [],
+    "extra": [
+     "same_patient"
+    ],
+    "notes": [
+     "ok mild with symptoms",
+     "signature stamp"
+    ],
+    "cost": 0.001878475,
+    "seconds": 13.07
+   },
+   {
+    "id": "dev-002",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "rest"
+    ],
+    "cost": 0.030046975,
+    "seconds": 23.4
+   },
+   {
+    "id": "dev-003",
+    "want": [
+     "cgm_need"
+    ],
+    "got": [
+     "cgm_need"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "oral"
+    ],
+    "cost": 0.001554675,
+    "seconds": 12.16
+   },
+   {
+    "id": "dev-004",
+    "want": [
+     "same_patient"
+    ],
+    "got": [
+     "same_patient"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok mild with symptoms"
+    ],
+    "cost": 0.0018534749999999998,
+    "seconds": 13.23
+   },
+   {
+    "id": "dev-005",
+    "want": [
+     "item",
+     "practitioner_id"
+    ],
+    "got": [
+     "item",
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mbi_only",
+     "border_ok"
+    ],
+    "cost": 0.001821475,
+    "seconds": 12.87
+   },
+   {
+    "id": "dev-006",
+    "want": [
+     "order_date"
+    ],
+    "got": [
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "ok insulin",
+     "heavy fax"
+    ],
+    "cost": 0.001481675,
+    "seconds": 12.01
+   },
+   {
+    "id": "dev-007",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [],
+    "cost": 0.029886975,
+    "seconds": 23.869999999999997
+   },
+   {
+    "id": "dev-008",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest"
+    ],
+    "cost": 0.030234109999999998,
+    "seconds": 17.07
+   },
+   {
+    "id": "dev-009",
+    "want": [
+     "practitioner_id"
+    ],
+    "got": [
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mbi_only",
+     "ok insulin"
+    ],
+    "cost": 0.00113981,
+    "seconds": 5.12
+   },
+   {
+    "id": "dev-010",
+    "want": [
+     "cpap_eval",
+     "patient_id",
+     "signature"
+    ],
+    "got": [
+     "cpap_eval",
+     "patient_id",
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "signature on_file"
+    ],
+    "cost": 0.0013496100000000002,
+    "seconds": 4.78
+   },
+   {
+    "id": "dev-011",
+    "want": [
+     "oxy_test"
+    ],
+    "got": [
+     "oxy_test"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "too_high"
+    ],
+    "cost": 0.0013521100000000001,
+    "seconds": 5.25
+   },
+   {
+    "id": "dev-012",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mbi_only",
+     "ok insulin"
+    ],
+    "cost": 0.02526681,
+    "seconds": 15.55
+   },
+   {
+    "id": "dev-013",
+    "want": [
+     "cpap_eval",
+     "practitioner_id",
+     "same_patient"
+    ],
+    "got": [
+     "cpap_eval",
+     "practitioner_id",
+     "same_patient"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [],
+    "cost": 0.0014036100000000002,
+    "seconds": 5.77
+   },
+   {
+    "id": "dev-014",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "exercise_ok",
+     "heavy fax"
+    ],
+    "cost": 0.031154110000000002,
+    "seconds": 18.29
+   },
+   {
+    "id": "dev-015",
+    "want": [
+     "order_date"
+    ],
+    "got": [
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok insulin"
+    ],
+    "cost": 0.00119731,
+    "seconds": 5.54
+   },
+   {
+    "id": "dev-016",
+    "want": [
+     "same_patient",
+     "signature"
+    ],
+    "got": [
+     "same_patient",
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok mild with symptoms",
+     "signature on_file",
+     "heavy fax"
+    ],
+    "cost": 0.00143361,
+    "seconds": 5.94
+   },
+   {
+    "id": "dev-017",
+    "want": [
+     "signature"
+    ],
+    "got": [
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "rest",
+     "signature on_file",
+     "heavy fax"
+    ],
+    "cost": 0.00144011,
+    "seconds": 5.68
+   },
+   {
+    "id": "dev-018",
+    "want": [
+     "order_date"
+    ],
+    "got": [
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok insulin"
+    ],
+    "cost": 0.00115131,
+    "seconds": 5.16
+   },
+   {
+    "id": "dev-019",
+    "want": [
+     "cpap_study"
+    ],
+    "got": [
+     "cpap_study"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "few_events",
+     "heavy fax"
+    ],
+    "cost": 0.0014196100000000002,
+    "seconds": 5.77
+   },
+   {
+    "id": "dev-020",
+    "want": [
+     "order_date",
+     "oxy_tester",
+     "same_patient"
+    ],
+    "got": [
+     "order_date",
+     "oxy_tester",
+     "same_patient"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest"
+    ],
+    "cost": 0.00143511,
+    "seconds": 5.64
+   },
+   {
+    "id": "dev-021",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok insulin"
+    ],
+    "cost": 0.02504831,
+    "seconds": 13.309999999999999
+   },
+   {
+    "id": "dev-022",
+    "want": [
+     "order_date"
+    ],
+    "got": [
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [],
+    "cost": 0.00136461,
+    "seconds": 5.42
+   },
+   {
+    "id": "dev-023",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "exercise_ok"
+    ],
+    "cost": 0.03094061,
+    "seconds": 17.3
+   },
+   {
+    "id": "dev-024",
+    "want": [
+     "cgm_diabetes"
+    ],
+    "got": [
+     "cgm_diabetes"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "prediabetes"
+    ],
+    "cost": 0.00115281,
+    "seconds": 5.55
+   },
+   {
+    "id": "dev-025",
+    "want": [
+     "cpap_study",
+     "patient_id"
+    ],
+    "got": [
+     "cpap_study",
+     "patient_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "few_events",
+     "heavy fax"
+    ],
+    "cost": 0.0012626100000000002,
+    "seconds": 4.69
+   },
+   {
+    "id": "dev-026",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "border_ok",
+     "heavy fax"
+    ],
+    "cost": 0.030759110000000003,
+    "seconds": 17.74
+   },
+   {
+    "id": "dev-027",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok lows"
+    ],
+    "cost": 0.017098910000000002,
+    "seconds": 9.809999999999999
+   },
+   {
+    "id": "dev-028",
+    "want": [
+     "cpap_eval",
+     "item"
+    ],
+    "got": [
+     "cpap_eval",
+     "item"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "heavy fax"
+    ],
+    "cost": 0.020516709999999997,
+    "seconds": 10.95
+   },
+   {
+    "id": "dev-029",
+    "want": [
+     "oxy_test",
+     "signature"
+    ],
+    "got": [
+     "oxy_test",
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "border_no_cond",
+     "signature on_file"
+    ],
+    "cost": 0.00130411,
+    "seconds": 4.73
+   },
+   {
+    "id": "dev-030",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "ok severe"
+    ],
+    "cost": 0.01627941,
+    "seconds": 9.24
+   },
+   {
+    "id": "dev-031",
+    "want": [
+     "item"
+    ],
+    "got": [
+     "item"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mbi_only",
+     "ok mild with symptoms"
+    ],
+    "cost": 0.0012516100000000002,
+    "seconds": 4.61
+   },
+   {
+    "id": "dev-032",
+    "want": [
+     "oxy_test",
+     "practitioner_id"
+    ],
+    "got": [
+     "oxy_test",
+     "patient_id",
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [
+     "patient_id"
+    ],
+    "notes": [
+     "mbi_only",
+     "exercise_partial"
+    ],
+    "cost": 0.0010256100000000002,
+    "seconds": 2.57
+   },
+   {
+    "id": "dev-033",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "ok insulin"
+    ],
+    "cost": 0.01627191,
+    "seconds": 6.59
+   },
+   {
+    "id": "dev-034",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [],
+    "cost": 0.02061871,
+    "seconds": 9.030000000000001
+   },
+   {
+    "id": "dev-035",
+    "want": [
+     "item",
+     "signature"
+    ],
+    "got": [
+     "item",
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "exercise_ok",
+     "signature stamp"
+    ],
+    "cost": 0.00134811,
+    "seconds": 5.08
+   },
+   {
+    "id": "dev-036",
+    "want": [
+     "patient_id",
+     "practitioner_id"
+    ],
+    "got": [
+     "patient_id",
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok severe"
+    ],
+    "cost": 0.00118431,
+    "seconds": 5.4
+   },
+   {
+    "id": "dev-037",
+    "want": [
+     "cpap_eval",
+     "cpap_study",
+     "patient_id"
+    ],
+    "got": [
+     "cpap_eval",
+     "cpap_study",
+     "patient_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "few_events"
+    ],
+    "cost": 0.0012656100000000001,
+    "seconds": 4.64
+   },
+   {
+    "id": "dev-038",
+    "want": [
+     "order_date"
+    ],
+    "got": [
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "rest"
+    ],
+    "cost": 0.00131061,
+    "seconds": 4.96
+   },
+   {
+    "id": "dev-039",
+    "want": [
+     "order_date",
+     "same_patient"
+    ],
+    "got": [
+     "order_date",
+     "same_patient"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok insulin"
+    ],
+    "cost": 0.00109681,
+    "seconds": 4.9
+   },
+   {
+    "id": "dev-040",
+    "want": [
+     "patient_id"
+    ],
+    "got": [
+     "patient_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only"
+    ],
+    "cost": 0.00129311,
+    "seconds": 5.18
+   },
+   {
+    "id": "dev-041",
+    "want": [
+     "oxy_test"
+    ],
+    "got": [
+     "oxy_test"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "border_no_cond"
+    ],
+    "cost": 0.0014276100000000002,
+    "seconds": 5.56
+   },
+   {
+    "id": "dev-042",
+    "want": [
+     "cgm_diabetes"
+    ],
+    "got": [
+     "cgm_diabetes"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "prediabetes"
+    ],
+    "cost": 0.0012138099999999998,
+    "seconds": 5.78
+   },
+   {
+    "id": "dev-043",
+    "want": [
+     "cpap_eval",
+     "item",
+     "patient_id"
+    ],
+    "got": [
+     "cpap_eval",
+     "item",
+     "patient_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok mild with symptoms"
+    ],
+    "cost": 0.0013116100000000002,
+    "seconds": 5.03
+   },
+   {
+    "id": "dev-044",
+    "want": [
+     "signature"
+    ],
+    "got": [
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mbi_only",
+     "rest",
+     "signature stamp"
+    ],
+    "cost": 0.0015306100000000002,
+    "seconds": 6.55
+   },
+   {
+    "id": "dev-045",
+    "want": [
+     "cgm_need",
+     "cgm_visit"
+    ],
+    "got": [
+     "cgm_need",
+     "cgm_visit"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "oral"
+    ],
+    "cost": 0.0007798099999999999,
+    "seconds": 2.6
+   },
+   {
+    "id": "dev-046",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [],
+    "cost": 0.02018571,
+    "seconds": 6.62
+   },
+   {
+    "id": "dev-047",
+    "want": [
+     "order_date"
+    ],
+    "got": [
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest"
+    ],
+    "cost": 0.00101211,
+    "seconds": 2.57
+   }
+  ]
+ }
+]

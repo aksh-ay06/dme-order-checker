@@ -1,0 +1,60 @@
+{"id": "heldout-000", "product": "cgm", "gaps": [], "notes": ["ok insulin", "heavy fax"], "pages": ["heldout-000-p1.png", "heldout-000-p2.png"]}
+{"id": "heldout-001", "product": "cpap", "gaps": [], "notes": ["mbi_only", "heavy fax"], "pages": ["heldout-001-p1.png", "heldout-001-p2.png", "heldout-001-p3.png"]}
+{"id": "heldout-002", "product": "oxygen", "gaps": ["item", "oxy_test", "signature"], "notes": ["border_no_cond", "signature on_file", "heavy fax"], "pages": ["heldout-002-p1.png", "heldout-002-p2.png", "heldout-002-p3.png"]}
+{"id": "heldout-003", "product": "cgm", "gaps": ["item", "order_date"], "notes": ["mbi_only", "ok lows", "heavy fax"], "pages": ["heldout-003-p1.png", "heldout-003-p2.png"]}
+{"id": "heldout-004", "product": "cpap", "gaps": [], "notes": ["mbi_only"], "pages": ["heldout-004-p1.png", "heldout-004-p2.png", "heldout-004-p3.png"]}
+{"id": "heldout-005", "product": "oxygen", "gaps": [], "notes": ["exercise_ok", "heavy fax"], "pages": ["heldout-005-p1.png", "heldout-005-p2.png", "heldout-005-p3.png"]}
+{"id": "heldout-006", "product": "cgm", "gaps": ["item"], "notes": ["video_visit", "ok severe"], "pages": ["heldout-006-p1.png", "heldout-006-p2.png"]}
+{"id": "heldout-007", "product": "cpap", "gaps": [], "notes": ["ok mild with symptoms", "heavy fax"], "pages": ["heldout-007-p1.png", "heldout-007-p2.png", "heldout-007-p3.png"]}
+{"id": "heldout-008", "product": "oxygen", "gaps": [], "notes": ["rest", "heavy fax"], "pages": ["heldout-008-p1.png", "heldout-008-p2.png", "heldout-008-p3.png"]}
+{"id": "heldout-009", "product": "cgm", "gaps": ["cgm_need"], "notes": ["video_visit", "lows_no_change", "heavy fax"], "pages": ["heldout-009-p1.png", "heldout-009-p2.png"]}
+{"id": "heldout-010", "product": "cpap", "gaps": ["cpap_study", "signature"], "notes": ["too_low", "signature stamp", "heavy fax"], "pages": ["heldout-010-p1.png", "heldout-010-p2.png", "heldout-010-p3.png"]}
+{"id": "heldout-011", "product": "oxygen", "gaps": ["oxy_tester"], "notes": ["rest"], "pages": ["heldout-011-p1.png", "heldout-011-p2.png", "heldout-011-p3.png"]}
+{"id": "heldout-012", "product": "cgm", "gaps": [], "notes": ["ok insulin", "heavy fax"], "pages": ["heldout-012-p1.png", "heldout-012-p2.png"]}
+{"id": "heldout-013", "product": "cpap", "gaps": [], "notes": ["npi_only", "ok mild with symptoms"], "pages": ["heldout-013-p1.png", "heldout-013-p2.png", "heldout-013-p3.png"]}
+{"id": "heldout-014", "product": "oxygen", "gaps": ["patient_id"], "notes": ["rest", "heavy fax"], "pages": ["heldout-014-p1.png", "heldout-014-p2.png", "heldout-014-p3.png"]}
+{"id": "heldout-015", "product": "cgm", "gaps": ["patient_id"], "notes": ["video_visit", "ok insulin", "heavy fax"], "pages": ["heldout-015-p1.png", "heldout-015-p2.png"]}
+{"id": "heldout-016", "product": "cpap", "gaps": ["cpap_eval", "patient_id"], "notes": ["npi_only"], "pages": ["heldout-016-p1.png", "heldout-016-p2.png", "heldout-016-p3.png"]}
+{"id": "heldout-017", "product": "oxygen", "gaps": [], "notes": ["exercise_ok", "heavy fax"], "pages": ["heldout-017-p1.png", "heldout-017-p2.png", "heldout-017-p3.png"]}
+{"id": "heldout-018", "product": "cgm", "gaps": [], "notes": ["video_visit", "ok severe", "heavy fax"], "pages": ["heldout-018-p1.png", "heldout-018-p2.png"]}
+{"id": "heldout-019", "product": "cpap", "gaps": ["signature"], "notes": ["npi_only", "signature stamp"], "pages": ["heldout-019-p1.png", "heldout-019-p2.png", "heldout-019-p3.png"]}
+{"id": "heldout-020", "product": "oxygen", "gaps": ["item", "practitioner_id"], "notes": ["rest", "heavy fax"], "pages": ["heldout-020-p1.png", "heldout-020-p2.png", "heldout-020-p3.png"]}
+{"id": "heldout-021", "product": "cgm", "gaps": ["cgm_diabetes", "cgm_need"], "notes": ["mbi_only", "prediabetes", "oral_none", "heavy fax"], "pages": ["heldout-021-p1.png", "heldout-021-p2.png"]}
+{"id": "heldout-022", "product": "cpap", "gaps": ["item", "practitioner_id"], "notes": [], "pages": ["heldout-022-p1.png", "heldout-022-p2.png", "heldout-022-p3.png"]}
+{"id": "heldout-023", "product": "oxygen", "gaps": ["same_patient"], "notes": ["npi_only", "exercise_ok"], "pages": ["heldout-023-p1.png", "heldout-023-p2.png", "heldout-023-p3.png"]}
+{"id": "heldout-024", "product": "cgm", "gaps": [], "notes": ["ok lows", "heavy fax"], "pages": ["heldout-024-p1.png", "heldout-024-p2.png"]}
+{"id": "heldout-025", "product": "cpap", "gaps": ["cpap_eval", "practitioner_id"], "notes": ["mbi_only"], "pages": ["heldout-025-p1.png", "heldout-025-p2.png", "heldout-025-p3.png"]}
+{"id": "heldout-026", "product": "oxygen", "gaps": ["item", "same_patient", "signature"], "notes": ["border_ok", "signature on_file"], "pages": ["heldout-026-p1.png", "heldout-026-p2.png", "heldout-026-p3.png"]}
+{"id": "heldout-027", "product": "cgm", "gaps": ["order_date"], "notes": ["video_visit", "ok insulin", "heavy fax"], "pages": ["heldout-027-p1.png", "heldout-027-p2.png"]}
+{"id": "heldout-028", "product": "cpap", "gaps": ["item", "order_date"], "notes": ["npi_only"], "pages": ["heldout-028-p1.png", "heldout-028-p2.png", "heldout-028-p3.png"]}
+{"id": "heldout-029", "product": "oxygen", "gaps": [], "notes": ["mbi_only", "rest"], "pages": ["heldout-029-p1.png", "heldout-029-p2.png", "heldout-029-p3.png"]}
+{"id": "heldout-030", "product": "cgm", "gaps": [], "notes": ["npi_only", "ok lows", "heavy fax"], "pages": ["heldout-030-p1.png", "heldout-030-p2.png"]}
+{"id": "heldout-031", "product": "cpap", "gaps": ["order_date"], "notes": ["heavy fax"], "pages": ["heldout-031-p1.png", "heldout-031-p2.png", "heldout-031-p3.png"]}
+{"id": "heldout-032", "product": "oxygen", "gaps": [], "notes": ["rest"], "pages": ["heldout-032-p1.png", "heldout-032-p2.png", "heldout-032-p3.png"]}
+{"id": "heldout-033", "product": "cgm", "gaps": ["item", "patient_id", "practitioner_id"], "notes": ["video_visit", "ok severe"], "pages": ["heldout-033-p1.png", "heldout-033-p2.png"]}
+{"id": "heldout-034", "product": "cpap", "gaps": [], "notes": ["ok mild with symptoms", "heavy fax"], "pages": ["heldout-034-p1.png", "heldout-034-p2.png", "heldout-034-p3.png"]}
+{"id": "heldout-035", "product": "oxygen", "gaps": ["oxy_test", "oxy_tester", "same_patient"], "notes": ["too_high"], "pages": ["heldout-035-p1.png", "heldout-035-p2.png", "heldout-035-p3.png"]}
+{"id": "heldout-036", "product": "cgm", "gaps": ["order_date"], "notes": ["ok severe", "heavy fax"], "pages": ["heldout-036-p1.png", "heldout-036-p2.png"]}
+{"id": "heldout-037", "product": "cpap", "gaps": [], "notes": [], "pages": ["heldout-037-p1.png", "heldout-037-p2.png", "heldout-037-p3.png"]}
+{"id": "heldout-038", "product": "oxygen", "gaps": ["oxy_test", "patient_id", "signature"], "notes": ["too_high", "signature stamp", "heavy fax"], "pages": ["heldout-038-p1.png", "heldout-038-p2.png", "heldout-038-p3.png"]}
+{"id": "heldout-039", "product": "cgm", "gaps": ["order_date"], "notes": ["npi_only", "ok lows"], "pages": ["heldout-039-p1.png", "heldout-039-p2.png"]}
+{"id": "heldout-040", "product": "cpap", "gaps": ["same_patient"], "notes": [], "pages": ["heldout-040-p1.png", "heldout-040-p2.png", "heldout-040-p3.png"]}
+{"id": "heldout-041", "product": "oxygen", "gaps": ["practitioner_id"], "notes": ["rest"], "pages": ["heldout-041-p1.png", "heldout-041-p2.png", "heldout-041-p3.png"]}
+{"id": "heldout-042", "product": "cgm", "gaps": ["practitioner_id"], "notes": ["ok lows"], "pages": ["heldout-042-p1.png", "heldout-042-p2.png"]}
+{"id": "heldout-043", "product": "cpap", "gaps": [], "notes": [], "pages": ["heldout-043-p1.png", "heldout-043-p2.png", "heldout-043-p3.png"]}
+{"id": "heldout-044", "product": "oxygen", "gaps": [], "notes": ["rest", "heavy fax"], "pages": ["heldout-044-p1.png", "heldout-044-p2.png", "heldout-044-p3.png"]}
+{"id": "heldout-045", "product": "cgm", "gaps": ["item"], "notes": ["npi_only", "ok lows", "heavy fax"], "pages": ["heldout-045-p1.png", "heldout-045-p2.png"]}
+{"id": "heldout-046", "product": "cpap", "gaps": [], "notes": ["heavy fax"], "pages": ["heldout-046-p1.png", "heldout-046-p2.png", "heldout-046-p3.png"]}
+{"id": "heldout-047", "product": "oxygen", "gaps": ["practitioner_id"], "notes": ["border_ok"], "pages": ["heldout-047-p1.png", "heldout-047-p2.png", "heldout-047-p3.png"]}
+{"id": "heldout-048", "product": "cgm", "gaps": [], "notes": ["ok insulin", "heavy fax"], "pages": ["heldout-048-p1.png", "heldout-048-p2.png"]}
+{"id": "heldout-049", "product": "cpap", "gaps": [], "notes": ["heavy fax"], "pages": ["heldout-049-p1.png", "heldout-049-p2.png", "heldout-049-p3.png"]}
+{"id": "heldout-050", "product": "oxygen", "gaps": [], "notes": ["npi_only", "exercise_ok", "heavy fax"], "pages": ["heldout-050-p1.png", "heldout-050-p2.png", "heldout-050-p3.png"]}
+{"id": "heldout-051", "product": "cgm", "gaps": ["cgm_need"], "notes": ["oral"], "pages": ["heldout-051-p1.png", "heldout-051-p2.png"]}
+{"id": "heldout-052", "product": "cpap", "gaps": ["cpap_eval"], "notes": ["mbi_only", "ok mild with symptoms", "heavy fax"], "pages": ["heldout-052-p1.png", "heldout-052-p2.png", "heldout-052-p3.png"]}
+{"id": "heldout-053", "product": "oxygen", "gaps": [], "notes": ["npi_only", "rest", "heavy fax"], "pages": ["heldout-053-p1.png", "heldout-053-p2.png", "heldout-053-p3.png"]}
+{"id": "heldout-054", "product": "cgm", "gaps": ["item"], "notes": ["ok lows", "heavy fax"], "pages": ["heldout-054-p1.png", "heldout-054-p2.png"]}
+{"id": "heldout-055", "product": "cpap", "gaps": [], "notes": ["ok mild with symptoms"], "pages": ["heldout-055-p1.png", "heldout-055-p2.png", "heldout-055-p3.png"]}
+{"id": "heldout-056", "product": "oxygen", "gaps": [], "notes": ["npi_only", "rest"], "pages": ["heldout-056-p1.png", "heldout-056-p2.png", "heldout-056-p3.png"]}
+{"id": "heldout-057", "product": "cgm", "gaps": [], "notes": ["video_visit", "ok severe", "heavy fax"], "pages": ["heldout-057-p1.png", "heldout-057-p2.png"]}
+{"id": "heldout-058", "product": "cpap", "gaps": ["cpap_eval", "cpap_study", "same_patient"], "notes": ["mild_no_sx"], "pages": ["heldout-058-p1.png", "heldout-058-p2.png", "heldout-058-p3.png"]}
+{"id": "heldout-059", "product": "oxygen", "gaps": ["item", "order_date", "patient_id"], "notes": ["rest"], "pages": ["heldout-059-p1.png", "heldout-059-p2.png", "heldout-059-p3.png"]}

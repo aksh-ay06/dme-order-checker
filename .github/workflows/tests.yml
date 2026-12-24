@@ -1,0 +1,23 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          python-version: "3.12"
+      - run: uv sync --frozen --extra llm
+      - run: uv run --frozen pytest -q
+      - name: Re-score the recorded held-out run
+        run: uv run --frozen order-check eval --set heldout --mode replay --strategy read-haiku judge-haiku confirm-sonnet judge-sonnet

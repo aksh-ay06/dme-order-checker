@@ -1,0 +1,5 @@
+[{"id":"heldout-009","label":"Glucose monitor"},
+ {"id":"heldout-002","label":"Home oxygen"},
+ {"id":"heldout-058","label":"CPAP"},
+ {"id":"heldout-024","label":"Complete order"},
+ {"id":"heldout-001","label":"One it got wrong","note":"This order is complete, and the checker was wrong to hold it. The note says the patient was seen in the office, but the model did not record that as an in-person visit."}]

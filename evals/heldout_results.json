@@ -1,0 +1,3926 @@
+[
+ {
+  "strategy": "read-haiku",
+  "orders": 60,
+  "gaps": 56,
+  "gaps_found": 53,
+  "false_alarms": 3,
+  "exact_orders": 56,
+  "incomplete_orders": 34,
+  "wrongly_cleared": 1,
+  "complete_orders": 26,
+  "wrongly_held": 2,
+  "cost_per_order": 0.0013904433333333335,
+  "median_seconds": 6.35,
+  "rows": [
+   {
+    "id": "heldout-000",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok insulin",
+     "heavy fax"
+    ],
+    "cost": 0.00121281,
+    "seconds": 11.0
+   },
+   {
+    "id": "heldout-001",
+    "want": [],
+    "got": [
+     "cpap_eval"
+    ],
+    "missed": [],
+    "extra": [
+     "cpap_eval"
+    ],
+    "notes": [
+     "mbi_only",
+     "heavy fax"
+    ],
+    "cost": 0.0014081100000000002,
+    "seconds": 11.22
+   },
+   {
+    "id": "heldout-002",
+    "want": [
+     "item",
+     "oxy_test",
+     "signature"
+    ],
+    "got": [
+     "item",
+     "oxy_test",
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "border_no_cond",
+     "signature on_file",
+     "heavy fax"
+    ],
+    "cost": 0.00160161,
+    "seconds": 12.4
+   },
+   {
+    "id": "heldout-003",
+    "want": [
+     "item",
+     "order_date"
+    ],
+    "got": [
+     "item",
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mbi_only",
+     "ok lows",
+     "heavy fax"
+    ],
+    "cost": 0.00128031,
+    "seconds": 11.88
+   },
+   {
+    "id": "heldout-004",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mbi_only"
+    ],
+    "cost": 0.00137811,
+    "seconds": 10.55
+   },
+   {
+    "id": "heldout-005",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "exercise_ok",
+     "heavy fax"
+    ],
+    "cost": 0.00150511,
+    "seconds": 11.85
+   },
+   {
+    "id": "heldout-006",
+    "want": [
+     "item"
+    ],
+    "got": [
+     "item"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "ok severe"
+    ],
+    "cost": 0.00127631,
+    "seconds": 11.5
+   },
+   {
+    "id": "heldout-007",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok mild with symptoms",
+     "heavy fax"
+    ],
+    "cost": 0.00137461,
+    "seconds": 10.98
+   },
+   {
+    "id": "heldout-008",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest",
+     "heavy fax"
+    ],
+    "cost": 0.00141561,
+    "seconds": 6.54
+   },
+   {
+    "id": "heldout-009",
+    "want": [
+     "cgm_need"
+    ],
+    "got": [
+     "cgm_need"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "lows_no_change",
+     "heavy fax"
+    ],
+    "cost": 0.0012383099999999998,
+    "seconds": 6.52
+   },
+   {
+    "id": "heldout-010",
+    "want": [
+     "cpap_study",
+     "signature"
+    ],
+    "got": [
+     "cpap_study",
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "too_low",
+     "signature stamp",
+     "heavy fax"
+    ],
+    "cost": 0.00148061,
+    "seconds": 6.62
+   },
+   {
+    "id": "heldout-011",
+    "want": [
+     "oxy_tester"
+    ],
+    "got": [
+     "oxy_tester"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest"
+    ],
+    "cost": 0.00148911,
+    "seconds": 6.48
+   },
+   {
+    "id": "heldout-012",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok insulin",
+     "heavy fax"
+    ],
+    "cost": 0.00115431,
+    "seconds": 5.53
+   },
+   {
+    "id": "heldout-013",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "ok mild with symptoms"
+    ],
+    "cost": 0.0013331100000000002,
+    "seconds": 5.01
+   },
+   {
+    "id": "heldout-014",
+    "want": [
+     "patient_id"
+    ],
+    "got": [
+     "patient_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest",
+     "heavy fax"
+    ],
+    "cost": 0.0015646100000000001,
+    "seconds": 6.8
+   },
+   {
+    "id": "heldout-015",
+    "want": [
+     "patient_id"
+    ],
+    "got": [
+     "patient_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "ok insulin",
+     "heavy fax"
+    ],
+    "cost": 0.0012203099999999998,
+    "seconds": 5.77
+   },
+   {
+    "id": "heldout-016",
+    "want": [
+     "cpap_eval",
+     "patient_id"
+    ],
+    "got": [
+     "cpap_eval",
+     "patient_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only"
+    ],
+    "cost": 0.0013231100000000002,
+    "seconds": 5.42
+   },
+   {
+    "id": "heldout-017",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "exercise_ok",
+     "heavy fax"
+    ],
+    "cost": 0.0017181100000000001,
+    "seconds": 7.71
+   },
+   {
+    "id": "heldout-018",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "ok severe",
+     "heavy fax"
+    ],
+    "cost": 0.0012713099999999999,
+    "seconds": 6.35
+   },
+   {
+    "id": "heldout-019",
+    "want": [
+     "signature"
+    ],
+    "got": [
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "signature stamp"
+    ],
+    "cost": 0.0014746100000000001,
+    "seconds": 6.2
+   },
+   {
+    "id": "heldout-020",
+    "want": [
+     "item",
+     "practitioner_id"
+    ],
+    "got": [
+     "item",
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest",
+     "heavy fax"
+    ],
+    "cost": 0.00157711,
+    "seconds": 7.4
+   },
+   {
+    "id": "heldout-021",
+    "want": [
+     "cgm_diabetes",
+     "cgm_need"
+    ],
+    "got": [
+     "cgm_diabetes",
+     "cgm_need"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mbi_only",
+     "prediabetes",
+     "oral_none",
+     "heavy fax"
+    ],
+    "cost": 0.0012598099999999999,
+    "seconds": 6.51
+   },
+   {
+    "id": "heldout-022",
+    "want": [
+     "item",
+     "practitioner_id"
+    ],
+    "got": [
+     "cpap_eval",
+     "item",
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [
+     "cpap_eval"
+    ],
+    "notes": [],
+    "cost": 0.0012821100000000002,
+    "seconds": 4.8
+   },
+   {
+    "id": "heldout-023",
+    "want": [
+     "same_patient"
+    ],
+    "got": [
+     "same_patient"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "exercise_ok"
+    ],
+    "cost": 0.0016956100000000002,
+    "seconds": 7.56
+   },
+   {
+    "id": "heldout-024",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok lows",
+     "heavy fax"
+    ],
+    "cost": 0.00128381,
+    "seconds": 6.33
+   },
+   {
+    "id": "heldout-025",
+    "want": [
+     "cpap_eval",
+     "practitioner_id"
+    ],
+    "got": [
+     "cpap_eval",
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mbi_only"
+    ],
+    "cost": 0.00142661,
+    "seconds": 5.94
+   },
+   {
+    "id": "heldout-026",
+    "want": [
+     "item",
+     "same_patient",
+     "signature"
+    ],
+    "got": [
+     "item",
+     "same_patient",
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "border_ok",
+     "signature on_file"
+    ],
+    "cost": 0.0014666100000000001,
+    "seconds": 6.26
+   },
+   {
+    "id": "heldout-027",
+    "want": [
+     "order_date"
+    ],
+    "got": [
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "ok insulin",
+     "heavy fax"
+    ],
+    "cost": 0.0011273099999999999,
+    "seconds": 5.13
+   },
+   {
+    "id": "heldout-028",
+    "want": [
+     "item",
+     "order_date"
+    ],
+    "got": [
+     "item",
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only"
+    ],
+    "cost": 0.0013641100000000002,
+    "seconds": 5.4
+   },
+   {
+    "id": "heldout-029",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mbi_only",
+     "rest"
+    ],
+    "cost": 0.00140561,
+    "seconds": 5.59
+   },
+   {
+    "id": "heldout-030",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "ok lows",
+     "heavy fax"
+    ],
+    "cost": 0.00127631,
+    "seconds": 7.03
+   },
+   {
+    "id": "heldout-031",
+    "want": [
+     "order_date"
+    ],
+    "got": [
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "heavy fax"
+    ],
+    "cost": 0.0014501100000000001,
+    "seconds": 6.29
+   },
+   {
+    "id": "heldout-032",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest"
+    ],
+    "cost": 0.0015291100000000002,
+    "seconds": 6.49
+   },
+   {
+    "id": "heldout-033",
+    "want": [
+     "item",
+     "patient_id",
+     "practitioner_id"
+    ],
+    "got": [],
+    "missed": [
+     "item",
+     "patient_id",
+     "practitioner_id"
+    ],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "ok severe"
+    ],
+    "cost": 0.00121431,
+    "seconds": 6.15
+   },
+   {
+    "id": "heldout-034",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok mild with symptoms",
+     "heavy fax"
+    ],
+    "cost": 0.00136811,
+    "seconds": 5.46
+   },
+   {
+    "id": "heldout-035",
+    "want": [
+     "oxy_test",
+     "oxy_tester",
+     "same_patient"
+    ],
+    "got": [
+     "oxy_test",
+     "oxy_tester",
+     "same_patient"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "too_high"
+    ],
+    "cost": 0.00160511,
+    "seconds": 7.29
+   },
+   {
+    "id": "heldout-036",
+    "want": [
+     "order_date"
+    ],
+    "got": [
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok severe",
+     "heavy fax"
+    ],
+    "cost": 0.00117431,
+    "seconds": 5.72
+   },
+   {
+    "id": "heldout-037",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [],
+    "cost": 0.0014051100000000002,
+    "seconds": 5.74
+   },
+   {
+    "id": "heldout-038",
+    "want": [
+     "oxy_test",
+     "patient_id",
+     "signature"
+    ],
+    "got": [
+     "oxy_test",
+     "patient_id",
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "too_high",
+     "signature stamp",
+     "heavy fax"
+    ],
+    "cost": 0.0015241100000000002,
+    "seconds": 6.57
+   },
+   {
+    "id": "heldout-039",
+    "want": [
+     "order_date"
+    ],
+    "got": [
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "ok lows"
+    ],
+    "cost": 0.0012008099999999999,
+    "seconds": 5.61
+   },
+   {
+    "id": "heldout-040",
+    "want": [
+     "same_patient"
+    ],
+    "got": [
+     "same_patient"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [],
+    "cost": 0.0014376100000000002,
+    "seconds": 5.83
+   },
+   {
+    "id": "heldout-041",
+    "want": [
+     "practitioner_id"
+    ],
+    "got": [
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest"
+    ],
+    "cost": 0.00136161,
+    "seconds": 5.34
+   },
+   {
+    "id": "heldout-042",
+    "want": [
+     "practitioner_id"
+    ],
+    "got": [
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok lows"
+    ],
+    "cost": 0.00117281,
+    "seconds": 5.35
+   },
+   {
+    "id": "heldout-043",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [],
+    "cost": 0.0014161100000000002,
+    "seconds": 5.75
+   },
+   {
+    "id": "heldout-044",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest",
+     "heavy fax"
+    ],
+    "cost": 0.00155611,
+    "seconds": 7.18
+   },
+   {
+    "id": "heldout-045",
+    "want": [
+     "item"
+    ],
+    "got": [
+     "item"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "ok lows",
+     "heavy fax"
+    ],
+    "cost": 0.00125081,
+    "seconds": 6.21
+   },
+   {
+    "id": "heldout-046",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "heavy fax"
+    ],
+    "cost": 0.00136661,
+    "seconds": 5.8
+   },
+   {
+    "id": "heldout-047",
+    "want": [
+     "practitioner_id"
+    ],
+    "got": [
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "border_ok"
+    ],
+    "cost": 0.0014046100000000001,
+    "seconds": 5.91
+   },
+   {
+    "id": "heldout-048",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok insulin",
+     "heavy fax"
+    ],
+    "cost": 0.00131231,
+    "seconds": 7.27
+   },
+   {
+    "id": "heldout-049",
+    "want": [],
+    "got": [
+     "cpap_eval"
+    ],
+    "missed": [],
+    "extra": [
+     "cpap_eval"
+    ],
+    "notes": [
+     "heavy fax"
+    ],
+    "cost": 0.00143361,
+    "seconds": 5.9
+   },
+   {
+    "id": "heldout-050",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "exercise_ok",
+     "heavy fax"
+    ],
+    "cost": 0.00158361,
+    "seconds": 7.54
+   },
+   {
+    "id": "heldout-051",
+    "want": [
+     "cgm_need"
+    ],
+    "got": [
+     "cgm_need"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "oral"
+    ],
+    "cost": 0.00120481,
+    "seconds": 5.55
+   },
+   {
+    "id": "heldout-052",
+    "want": [
+     "cpap_eval"
+    ],
+    "got": [
+     "cpap_eval"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mbi_only",
+     "ok mild with symptoms",
+     "heavy fax"
+    ],
+    "cost": 0.0013591100000000002,
+    "seconds": 6.2
+   },
+   {
+    "id": "heldout-053",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "rest",
+     "heavy fax"
+    ],
+    "cost": 0.0015891100000000001,
+    "seconds": 7.59
+   },
+   {
+    "id": "heldout-054",
+    "want": [
+     "item"
+    ],
+    "got": [
+     "item"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok lows",
+     "heavy fax"
+    ],
+    "cost": 0.0012628099999999998,
+    "seconds": 6.88
+   },
+   {
+    "id": "heldout-055",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok mild with symptoms"
+    ],
+    "cost": 0.0013801100000000001,
+    "seconds": 5.21
+   },
+   {
+    "id": "heldout-056",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "rest"
+    ],
+    "cost": 0.00162261,
+    "seconds": 7.42
+   },
+   {
+    "id": "heldout-057",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "ok severe",
+     "heavy fax"
+    ],
+    "cost": 0.0013233099999999999,
+    "seconds": 6.92
+   },
+   {
+    "id": "heldout-058",
+    "want": [
+     "cpap_eval",
+     "cpap_study",
+     "same_patient"
+    ],
+    "got": [
+     "cpap_eval",
+     "cpap_study",
+     "same_patient"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mild_no_sx"
+    ],
+    "cost": 0.0014281100000000002,
+    "seconds": 5.88
+   },
+   {
+    "id": "heldout-059",
+    "want": [
+     "item",
+     "order_date",
+     "patient_id"
+    ],
+    "got": [
+     "item",
+     "order_date",
+     "patient_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest"
+    ],
+    "cost": 0.00160461,
+    "seconds": 7.7
+   }
+  ]
+ },
+ {
+  "strategy": "judge-haiku",
+  "orders": 60,
+  "gaps": 56,
+  "gaps_found": 55,
+  "false_alarms": 5,
+  "exact_orders": 54,
+  "incomplete_orders": 34,
+  "wrongly_cleared": 1,
+  "complete_orders": 26,
+  "wrongly_held": 1,
+  "cost_per_order": 0.0008034016666666667,
+  "median_seconds": 2.52,
+  "rows": [
+   {
+    "id": "heldout-000",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok insulin",
+     "heavy fax"
+    ],
+    "cost": 0.00066841,
+    "seconds": 2.57
+   },
+   {
+    "id": "heldout-001",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mbi_only",
+     "heavy fax"
+    ],
+    "cost": 0.00098671,
+    "seconds": 3.83
+   },
+   {
+    "id": "heldout-002",
+    "want": [
+     "item",
+     "oxy_test",
+     "signature"
+    ],
+    "got": [
+     "item",
+     "oxy_test",
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "border_no_cond",
+     "signature on_file",
+     "heavy fax"
+    ],
+    "cost": 0.0009757100000000001,
+    "seconds": 3.41
+   },
+   {
+    "id": "heldout-003",
+    "want": [
+     "item",
+     "order_date"
+    ],
+    "got": [
+     "item",
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mbi_only",
+     "ok lows",
+     "heavy fax"
+    ],
+    "cost": 0.0007859100000000001,
+    "seconds": 4.09
+   },
+   {
+    "id": "heldout-004",
+    "want": [],
+    "got": [
+     "same_patient"
+    ],
+    "missed": [],
+    "extra": [
+     "same_patient"
+    ],
+    "notes": [
+     "mbi_only"
+    ],
+    "cost": 0.00095671,
+    "seconds": 3.4
+   },
+   {
+    "id": "heldout-005",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "exercise_ok",
+     "heavy fax"
+    ],
+    "cost": 0.0009062100000000001,
+    "seconds": 2.84
+   },
+   {
+    "id": "heldout-006",
+    "want": [
+     "item"
+    ],
+    "got": [
+     "item"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "ok severe"
+    ],
+    "cost": 0.00067491,
+    "seconds": 2.57
+   },
+   {
+    "id": "heldout-007",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok mild with symptoms",
+     "heavy fax"
+    ],
+    "cost": 0.0008997100000000001,
+    "seconds": 2.75
+   },
+   {
+    "id": "heldout-008",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest",
+     "heavy fax"
+    ],
+    "cost": 0.0008287100000000001,
+    "seconds": 2.33
+   },
+   {
+    "id": "heldout-009",
+    "want": [
+     "cgm_need"
+    ],
+    "got": [
+     "cgm_need"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "lows_no_change",
+     "heavy fax"
+    ],
+    "cost": 0.0006494100000000001,
+    "seconds": 2.42
+   },
+   {
+    "id": "heldout-010",
+    "want": [
+     "cpap_study",
+     "signature"
+    ],
+    "got": [
+     "cpap_study",
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "too_low",
+     "signature stamp",
+     "heavy fax"
+    ],
+    "cost": 0.0007797100000000001,
+    "seconds": 1.5
+   },
+   {
+    "id": "heldout-011",
+    "want": [
+     "oxy_tester"
+    ],
+    "got": [
+     "oxy_test",
+     "oxy_tester"
+    ],
+    "missed": [],
+    "extra": [
+     "oxy_test"
+    ],
+    "notes": [
+     "rest"
+    ],
+    "cost": 0.00086271,
+    "seconds": 2.29
+   },
+   {
+    "id": "heldout-012",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok insulin",
+     "heavy fax"
+    ],
+    "cost": 0.0005744100000000001,
+    "seconds": 1.82
+   },
+   {
+    "id": "heldout-013",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "ok mild with symptoms"
+    ],
+    "cost": 0.00087871,
+    "seconds": 2.54
+   },
+   {
+    "id": "heldout-014",
+    "want": [
+     "patient_id"
+    ],
+    "got": [
+     "patient_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest",
+     "heavy fax"
+    ],
+    "cost": 0.00097421,
+    "seconds": 3.3
+   },
+   {
+    "id": "heldout-015",
+    "want": [
+     "patient_id"
+    ],
+    "got": [
+     "patient_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "ok insulin",
+     "heavy fax"
+    ],
+    "cost": 0.0007694100000000001,
+    "seconds": 3.41
+   },
+   {
+    "id": "heldout-016",
+    "want": [
+     "cpap_eval",
+     "patient_id"
+    ],
+    "got": [
+     "cpap_eval",
+     "patient_id",
+     "same_patient"
+    ],
+    "missed": [],
+    "extra": [
+     "same_patient"
+    ],
+    "notes": [
+     "npi_only"
+    ],
+    "cost": 0.0010137100000000001,
+    "seconds": 3.65
+   },
+   {
+    "id": "heldout-017",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "exercise_ok",
+     "heavy fax"
+    ],
+    "cost": 0.00084721,
+    "seconds": 2.25
+   },
+   {
+    "id": "heldout-018",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "ok severe",
+     "heavy fax"
+    ],
+    "cost": 0.0005894100000000001,
+    "seconds": 1.74
+   },
+   {
+    "id": "heldout-019",
+    "want": [
+     "signature"
+    ],
+    "got": [
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "signature stamp"
+    ],
+    "cost": 0.00081871,
+    "seconds": 1.98
+   },
+   {
+    "id": "heldout-020",
+    "want": [
+     "item",
+     "practitioner_id"
+    ],
+    "got": [
+     "item",
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest",
+     "heavy fax"
+    ],
+    "cost": 0.00089871,
+    "seconds": 2.71
+   },
+   {
+    "id": "heldout-021",
+    "want": [
+     "cgm_diabetes",
+     "cgm_need"
+    ],
+    "got": [
+     "cgm_diabetes",
+     "cgm_need"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mbi_only",
+     "prediabetes",
+     "oral_none",
+     "heavy fax"
+    ],
+    "cost": 0.00075991,
+    "seconds": 3.57
+   },
+   {
+    "id": "heldout-022",
+    "want": [
+     "item",
+     "practitioner_id"
+    ],
+    "got": [
+     "item",
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [],
+    "cost": 0.00085871,
+    "seconds": 2.42
+   },
+   {
+    "id": "heldout-023",
+    "want": [
+     "same_patient"
+    ],
+    "got": [
+     "oxy_test",
+     "same_patient"
+    ],
+    "missed": [],
+    "extra": [
+     "oxy_test"
+    ],
+    "notes": [
+     "npi_only",
+     "exercise_ok"
+    ],
+    "cost": 0.00097721,
+    "seconds": 3.47
+   },
+   {
+    "id": "heldout-024",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok lows",
+     "heavy fax"
+    ],
+    "cost": 0.0006429100000000001,
+    "seconds": 2.52
+   },
+   {
+    "id": "heldout-025",
+    "want": [
+     "cpap_eval",
+     "practitioner_id"
+    ],
+    "got": [
+     "cpap_eval",
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mbi_only"
+    ],
+    "cost": 0.0009317100000000001,
+    "seconds": 3.04
+   },
+   {
+    "id": "heldout-026",
+    "want": [
+     "item",
+     "same_patient",
+     "signature"
+    ],
+    "got": [
+     "item",
+     "same_patient",
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "border_ok",
+     "signature on_file"
+    ],
+    "cost": 0.00095921,
+    "seconds": 3.31
+   },
+   {
+    "id": "heldout-027",
+    "want": [
+     "order_date"
+    ],
+    "got": [
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "ok insulin",
+     "heavy fax"
+    ],
+    "cost": 0.00056141,
+    "seconds": 1.77
+   },
+   {
+    "id": "heldout-028",
+    "want": [
+     "item",
+     "order_date"
+    ],
+    "got": [
+     "item",
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only"
+    ],
+    "cost": 0.00081371,
+    "seconds": 1.91
+   },
+   {
+    "id": "heldout-029",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mbi_only",
+     "rest"
+    ],
+    "cost": 0.0008767100000000001,
+    "seconds": 2.79
+   },
+   {
+    "id": "heldout-030",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "ok lows",
+     "heavy fax"
+    ],
+    "cost": 0.0006634100000000001,
+    "seconds": 2.53
+   },
+   {
+    "id": "heldout-031",
+    "want": [
+     "order_date"
+    ],
+    "got": [
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "heavy fax"
+    ],
+    "cost": 0.00083421,
+    "seconds": 2.24
+   },
+   {
+    "id": "heldout-032",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest"
+    ],
+    "cost": 0.00077921,
+    "seconds": 1.8
+   },
+   {
+    "id": "heldout-033",
+    "want": [
+     "item",
+     "patient_id",
+     "practitioner_id"
+    ],
+    "got": [
+     "item",
+     "patient_id",
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "ok severe"
+    ],
+    "cost": 0.0007629100000000001,
+    "seconds": 3.53
+   },
+   {
+    "id": "heldout-034",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok mild with symptoms",
+     "heavy fax"
+    ],
+    "cost": 0.00097821,
+    "seconds": 3.46
+   },
+   {
+    "id": "heldout-035",
+    "want": [
+     "oxy_test",
+     "oxy_tester",
+     "same_patient"
+    ],
+    "got": [
+     "oxy_test",
+     "oxy_tester",
+     "same_patient"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "too_high"
+    ],
+    "cost": 0.00075721,
+    "seconds": 1.52
+   },
+   {
+    "id": "heldout-036",
+    "want": [
+     "order_date"
+    ],
+    "got": [
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok severe",
+     "heavy fax"
+    ],
+    "cost": 0.00056391,
+    "seconds": 1.79
+   },
+   {
+    "id": "heldout-037",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [],
+    "cost": 0.0008132100000000001,
+    "seconds": 1.7
+   },
+   {
+    "id": "heldout-038",
+    "want": [
+     "oxy_test",
+     "patient_id",
+     "signature"
+    ],
+    "got": [
+     "oxy_test",
+     "patient_id",
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "too_high",
+     "signature stamp",
+     "heavy fax"
+    ],
+    "cost": 0.00094671,
+    "seconds": 3.14
+   },
+   {
+    "id": "heldout-039",
+    "want": [
+     "order_date"
+    ],
+    "got": [
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "ok lows"
+    ],
+    "cost": 0.00048141000000000004,
+    "seconds": 1.03
+   },
+   {
+    "id": "heldout-040",
+    "want": [
+     "same_patient"
+    ],
+    "got": [
+     "same_patient"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [],
+    "cost": 0.00078071,
+    "seconds": 1.71
+   },
+   {
+    "id": "heldout-041",
+    "want": [
+     "practitioner_id"
+    ],
+    "got": [
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest"
+    ],
+    "cost": 0.00087721,
+    "seconds": 2.47
+   },
+   {
+    "id": "heldout-042",
+    "want": [
+     "practitioner_id"
+    ],
+    "got": [
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok lows"
+    ],
+    "cost": 0.0006229100000000001,
+    "seconds": 2.35
+   },
+   {
+    "id": "heldout-043",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [],
+    "cost": 0.00077521,
+    "seconds": 1.62
+   },
+   {
+    "id": "heldout-044",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest",
+     "heavy fax"
+    ],
+    "cost": 0.00081821,
+    "seconds": 2.26
+   },
+   {
+    "id": "heldout-045",
+    "want": [
+     "item"
+    ],
+    "got": [
+     "item"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "ok lows",
+     "heavy fax"
+    ],
+    "cost": 0.00062841,
+    "seconds": 2.38
+   },
+   {
+    "id": "heldout-046",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "heavy fax"
+    ],
+    "cost": 0.00085821,
+    "seconds": 2.51
+   },
+   {
+    "id": "heldout-047",
+    "want": [
+     "practitioner_id"
+    ],
+    "got": [
+     "oxy_test",
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [
+     "oxy_test"
+    ],
+    "notes": [
+     "border_ok"
+    ],
+    "cost": 0.00089221,
+    "seconds": 2.59
+   },
+   {
+    "id": "heldout-048",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok insulin",
+     "heavy fax"
+    ],
+    "cost": 0.0005929100000000001,
+    "seconds": 1.75
+   },
+   {
+    "id": "heldout-049",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "heavy fax"
+    ],
+    "cost": 0.00077571,
+    "seconds": 1.67
+   },
+   {
+    "id": "heldout-050",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "exercise_ok",
+     "heavy fax"
+    ],
+    "cost": 0.0009217100000000001,
+    "seconds": 2.85
+   },
+   {
+    "id": "heldout-051",
+    "want": [
+     "cgm_need"
+    ],
+    "got": [
+     "cgm_need"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "oral"
+    ],
+    "cost": 0.0006379100000000001,
+    "seconds": 2.07
+   },
+   {
+    "id": "heldout-052",
+    "want": [
+     "cpap_eval"
+    ],
+    "got": [
+     "cpap_eval"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mbi_only",
+     "ok mild with symptoms",
+     "heavy fax"
+    ],
+    "cost": 0.0010202100000000001,
+    "seconds": 4.08
+   },
+   {
+    "id": "heldout-053",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "rest",
+     "heavy fax"
+    ],
+    "cost": 0.00087621,
+    "seconds": 2.73
+   },
+   {
+    "id": "heldout-054",
+    "want": [
+     "item"
+    ],
+    "got": [],
+    "missed": [
+     "item"
+    ],
+    "extra": [],
+    "notes": [
+     "ok lows",
+     "heavy fax"
+    ],
+    "cost": 0.0007034100000000001,
+    "seconds": 3.02
+   },
+   {
+    "id": "heldout-055",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok mild with symptoms"
+    ],
+    "cost": 0.00086921,
+    "seconds": 2.34
+   },
+   {
+    "id": "heldout-056",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "rest"
+    ],
+    "cost": 0.0008057100000000001,
+    "seconds": 1.97
+   },
+   {
+    "id": "heldout-057",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "ok severe",
+     "heavy fax"
+    ],
+    "cost": 0.00059491,
+    "seconds": 1.95
+   },
+   {
+    "id": "heldout-058",
+    "want": [
+     "cpap_eval",
+     "cpap_study",
+     "same_patient"
+    ],
+    "got": [
+     "cpap_eval",
+     "cpap_study",
+     "same_patient"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mild_no_sx"
+    ],
+    "cost": 0.00091621,
+    "seconds": 2.82
+   },
+   {
+    "id": "heldout-059",
+    "want": [
+     "item",
+     "order_date",
+     "patient_id"
+    ],
+    "got": [
+     "item",
+     "order_date",
+     "patient_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest"
+    ],
+    "cost": 0.0009357100000000001,
+    "seconds": 3.39
+   }
+  ]
+ },
+ {
+  "strategy": "confirm-sonnet",
+  "orders": 60,
+  "gaps": 56,
+  "gaps_found": 56,
+  "false_alarms": 3,
+  "exact_orders": 57,
+  "incomplete_orders": 34,
+  "wrongly_cleared": 0,
+  "complete_orders": 26,
+  "wrongly_held": 2,
+  "cost_per_order": 0.009059268333333334,
+  "median_seconds": 7.7,
+  "rows": [
+   {
+    "id": "heldout-000",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok insulin",
+     "heavy fax"
+    ],
+    "cost": 0.01680391,
+    "seconds": 15.85
+   },
+   {
+    "id": "heldout-001",
+    "want": [],
+    "got": [
+     "cpap_eval"
+    ],
+    "missed": [],
+    "extra": [
+     "cpap_eval"
+    ],
+    "notes": [
+     "mbi_only",
+     "heavy fax"
+    ],
+    "cost": 0.0014081100000000002,
+    "seconds": 11.22
+   },
+   {
+    "id": "heldout-002",
+    "want": [
+     "item",
+     "oxy_test",
+     "signature"
+    ],
+    "got": [
+     "item",
+     "oxy_test",
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "border_no_cond",
+     "signature on_file",
+     "heavy fax"
+    ],
+    "cost": 0.00160161,
+    "seconds": 12.4
+   },
+   {
+    "id": "heldout-003",
+    "want": [
+     "item",
+     "order_date"
+    ],
+    "got": [
+     "item",
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mbi_only",
+     "ok lows",
+     "heavy fax"
+    ],
+    "cost": 0.00128031,
+    "seconds": 11.88
+   },
+   {
+    "id": "heldout-004",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mbi_only"
+    ],
+    "cost": 0.021055209999999998,
+    "seconds": 15.100000000000001
+   },
+   {
+    "id": "heldout-005",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "exercise_ok",
+     "heavy fax"
+    ],
+    "cost": 0.02254221,
+    "seconds": 17.17
+   },
+   {
+    "id": "heldout-006",
+    "want": [
+     "item"
+    ],
+    "got": [
+     "item"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "ok severe"
+    ],
+    "cost": 0.00127631,
+    "seconds": 11.5
+   },
+   {
+    "id": "heldout-007",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok mild with symptoms",
+     "heavy fax"
+    ],
+    "cost": 0.020761709999999996,
+    "seconds": 15.21
+   },
+   {
+    "id": "heldout-008",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest",
+     "heavy fax"
+    ],
+    "cost": 0.02120271,
+    "seconds": 10.89
+   },
+   {
+    "id": "heldout-009",
+    "want": [
+     "cgm_need"
+    ],
+    "got": [
+     "cgm_need"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "lows_no_change",
+     "heavy fax"
+    ],
+    "cost": 0.0012383099999999998,
+    "seconds": 6.52
+   },
+   {
+    "id": "heldout-010",
+    "want": [
+     "cpap_study",
+     "signature"
+    ],
+    "got": [
+     "cpap_study",
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "too_low",
+     "signature stamp",
+     "heavy fax"
+    ],
+    "cost": 0.00148061,
+    "seconds": 6.62
+   },
+   {
+    "id": "heldout-011",
+    "want": [
+     "oxy_tester"
+    ],
+    "got": [
+     "oxy_tester"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest"
+    ],
+    "cost": 0.00148911,
+    "seconds": 6.48
+   },
+   {
+    "id": "heldout-012",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok insulin",
+     "heavy fax"
+    ],
+    "cost": 0.01678541,
+    "seconds": 9.79
+   },
+   {
+    "id": "heldout-013",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "ok mild with symptoms"
+    ],
+    "cost": 0.020290209999999996,
+    "seconds": 8.83
+   },
+   {
+    "id": "heldout-014",
+    "want": [
+     "patient_id"
+    ],
+    "got": [
+     "patient_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest",
+     "heavy fax"
+    ],
+    "cost": 0.0015646100000000001,
+    "seconds": 6.8
+   },
+   {
+    "id": "heldout-015",
+    "want": [
+     "patient_id"
+    ],
+    "got": [
+     "patient_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "ok insulin",
+     "heavy fax"
+    ],
+    "cost": 0.0012203099999999998,
+    "seconds": 5.77
+   },
+   {
+    "id": "heldout-016",
+    "want": [
+     "cpap_eval",
+     "patient_id"
+    ],
+    "got": [
+     "cpap_eval",
+     "patient_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only"
+    ],
+    "cost": 0.0013231100000000002,
+    "seconds": 5.42
+   },
+   {
+    "id": "heldout-017",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "exercise_ok",
+     "heavy fax"
+    ],
+    "cost": 0.022685209999999997,
+    "seconds": 12.940000000000001
+   },
+   {
+    "id": "heldout-018",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "ok severe",
+     "heavy fax"
+    ],
+    "cost": 0.01722241,
+    "seconds": 10.95
+   },
+   {
+    "id": "heldout-019",
+    "want": [
+     "signature"
+    ],
+    "got": [
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "signature stamp"
+    ],
+    "cost": 0.0014746100000000001,
+    "seconds": 6.2
+   },
+   {
+    "id": "heldout-020",
+    "want": [
+     "item",
+     "practitioner_id"
+    ],
+    "got": [
+     "item",
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest",
+     "heavy fax"
+    ],
+    "cost": 0.00157711,
+    "seconds": 7.4
+   },
+   {
+    "id": "heldout-021",
+    "want": [
+     "cgm_diabetes",
+     "cgm_need"
+    ],
+    "got": [
+     "cgm_diabetes",
+     "cgm_need"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mbi_only",
+     "prediabetes",
+     "oral_none",
+     "heavy fax"
+    ],
+    "cost": 0.0012598099999999999,
+    "seconds": 6.51
+   },
+   {
+    "id": "heldout-022",
+    "want": [
+     "item",
+     "practitioner_id"
+    ],
+    "got": [
+     "cpap_eval",
+     "item",
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [
+     "cpap_eval"
+    ],
+    "notes": [],
+    "cost": 0.0012821100000000002,
+    "seconds": 4.8
+   },
+   {
+    "id": "heldout-023",
+    "want": [
+     "same_patient"
+    ],
+    "got": [
+     "same_patient"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "exercise_ok"
+    ],
+    "cost": 0.0016956100000000002,
+    "seconds": 7.56
+   },
+   {
+    "id": "heldout-024",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok lows",
+     "heavy fax"
+    ],
+    "cost": 0.016824910000000002,
+    "seconds": 10.93
+   },
+   {
+    "id": "heldout-025",
+    "want": [
+     "cpap_eval",
+     "practitioner_id"
+    ],
+    "got": [
+     "cpap_eval",
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mbi_only"
+    ],
+    "cost": 0.00142661,
+    "seconds": 5.94
+   },
+   {
+    "id": "heldout-026",
+    "want": [
+     "item",
+     "same_patient",
+     "signature"
+    ],
+    "got": [
+     "item",
+     "same_patient",
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "border_ok",
+     "signature on_file"
+    ],
+    "cost": 0.0014666100000000001,
+    "seconds": 6.26
+   },
+   {
+    "id": "heldout-027",
+    "want": [
+     "order_date"
+    ],
+    "got": [
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "ok insulin",
+     "heavy fax"
+    ],
+    "cost": 0.0011273099999999999,
+    "seconds": 5.13
+   },
+   {
+    "id": "heldout-028",
+    "want": [
+     "item",
+     "order_date"
+    ],
+    "got": [
+     "item",
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only"
+    ],
+    "cost": 0.0013641100000000002,
+    "seconds": 5.4
+   },
+   {
+    "id": "heldout-029",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mbi_only",
+     "rest"
+    ],
+    "cost": 0.02185271,
+    "seconds": 10.16
+   },
+   {
+    "id": "heldout-030",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "ok lows",
+     "heavy fax"
+    ],
+    "cost": 0.016627410000000002,
+    "seconds": 11.11
+   },
+   {
+    "id": "heldout-031",
+    "want": [
+     "order_date"
+    ],
+    "got": [
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "heavy fax"
+    ],
+    "cost": 0.0014501100000000001,
+    "seconds": 6.29
+   },
+   {
+    "id": "heldout-032",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest"
+    ],
+    "cost": 0.02135621,
+    "seconds": 10.8
+   },
+   {
+    "id": "heldout-033",
+    "want": [
+     "item",
+     "patient_id",
+     "practitioner_id"
+    ],
+    "got": [
+     "item",
+     "patient_id",
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "ok severe"
+    ],
+    "cost": 0.015805410000000002,
+    "seconds": 10.06
+   },
+   {
+    "id": "heldout-034",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok mild with symptoms",
+     "heavy fax"
+    ],
+    "cost": 0.02061521,
+    "seconds": 9.7
+   },
+   {
+    "id": "heldout-035",
+    "want": [
+     "oxy_test",
+     "oxy_tester",
+     "same_patient"
+    ],
+    "got": [
+     "oxy_test",
+     "oxy_tester",
+     "same_patient"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "too_high"
+    ],
+    "cost": 0.00160511,
+    "seconds": 7.29
+   },
+   {
+    "id": "heldout-036",
+    "want": [
+     "order_date"
+    ],
+    "got": [
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok severe",
+     "heavy fax"
+    ],
+    "cost": 0.00117431,
+    "seconds": 5.72
+   },
+   {
+    "id": "heldout-037",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [],
+    "cost": 0.02081221,
+    "seconds": 9.67
+   },
+   {
+    "id": "heldout-038",
+    "want": [
+     "oxy_test",
+     "patient_id",
+     "signature"
+    ],
+    "got": [
+     "oxy_test",
+     "patient_id",
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "too_high",
+     "signature stamp",
+     "heavy fax"
+    ],
+    "cost": 0.0015241100000000002,
+    "seconds": 6.57
+   },
+   {
+    "id": "heldout-039",
+    "want": [
+     "order_date"
+    ],
+    "got": [
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "ok lows"
+    ],
+    "cost": 0.0012008099999999999,
+    "seconds": 5.61
+   },
+   {
+    "id": "heldout-040",
+    "want": [
+     "same_patient"
+    ],
+    "got": [
+     "same_patient"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [],
+    "cost": 0.0014376100000000002,
+    "seconds": 5.83
+   },
+   {
+    "id": "heldout-041",
+    "want": [
+     "practitioner_id"
+    ],
+    "got": [
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest"
+    ],
+    "cost": 0.00136161,
+    "seconds": 5.34
+   },
+   {
+    "id": "heldout-042",
+    "want": [
+     "practitioner_id"
+    ],
+    "got": [
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok lows"
+    ],
+    "cost": 0.00117281,
+    "seconds": 5.35
+   },
+   {
+    "id": "heldout-043",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [],
+    "cost": 0.02079321,
+    "seconds": 9.89
+   },
+   {
+    "id": "heldout-044",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest",
+     "heavy fax"
+    ],
+    "cost": 0.02149321,
+    "seconds": 11.7
+   },
+   {
+    "id": "heldout-045",
+    "want": [
+     "item"
+    ],
+    "got": [
+     "item"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "ok lows",
+     "heavy fax"
+    ],
+    "cost": 0.00125081,
+    "seconds": 6.21
+   },
+   {
+    "id": "heldout-046",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "heavy fax"
+    ],
+    "cost": 0.02091371,
+    "seconds": 10.14
+   },
+   {
+    "id": "heldout-047",
+    "want": [
+     "practitioner_id"
+    ],
+    "got": [
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "border_ok"
+    ],
+    "cost": 0.0014046100000000001,
+    "seconds": 5.91
+   },
+   {
+    "id": "heldout-048",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok insulin",
+     "heavy fax"
+    ],
+    "cost": 0.01687341,
+    "seconds": 11.399999999999999
+   },
+   {
+    "id": "heldout-049",
+    "want": [],
+    "got": [
+     "cpap_eval"
+    ],
+    "missed": [],
+    "extra": [
+     "cpap_eval"
+    ],
+    "notes": [
+     "heavy fax"
+    ],
+    "cost": 0.00143361,
+    "seconds": 5.9
+   },
+   {
+    "id": "heldout-050",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "exercise_ok",
+     "heavy fax"
+    ],
+    "cost": 0.022130709999999998,
+    "seconds": 12.35
+   },
+   {
+    "id": "heldout-051",
+    "want": [
+     "cgm_need"
+    ],
+    "got": [
+     "cgm_need"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "oral"
+    ],
+    "cost": 0.00120481,
+    "seconds": 5.55
+   },
+   {
+    "id": "heldout-052",
+    "want": [
+     "cpap_eval"
+    ],
+    "got": [
+     "cpap_eval"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mbi_only",
+     "ok mild with symptoms",
+     "heavy fax"
+    ],
+    "cost": 0.0013591100000000002,
+    "seconds": 6.2
+   },
+   {
+    "id": "heldout-053",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "rest",
+     "heavy fax"
+    ],
+    "cost": 0.02099621,
+    "seconds": 11.93
+   },
+   {
+    "id": "heldout-054",
+    "want": [
+     "item"
+    ],
+    "got": [
+     "item"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok lows",
+     "heavy fax"
+    ],
+    "cost": 0.0012628099999999998,
+    "seconds": 6.88
+   },
+   {
+    "id": "heldout-055",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok mild with symptoms"
+    ],
+    "cost": 0.02089721,
+    "seconds": 9.29
+   },
+   {
+    "id": "heldout-056",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "rest"
+    ],
+    "cost": 0.02095971,
+    "seconds": 11.48
+   },
+   {
+    "id": "heldout-057",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "ok severe",
+     "heavy fax"
+    ],
+    "cost": 0.01682441,
+    "seconds": 11.26
+   },
+   {
+    "id": "heldout-058",
+    "want": [
+     "cpap_eval",
+     "cpap_study",
+     "same_patient"
+    ],
+    "got": [
+     "cpap_eval",
+     "cpap_study",
+     "same_patient"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mild_no_sx"
+    ],
+    "cost": 0.0014281100000000002,
+    "seconds": 5.88
+   },
+   {
+    "id": "heldout-059",
+    "want": [
+     "item",
+     "order_date",
+     "patient_id"
+    ],
+    "got": [
+     "item",
+     "order_date",
+     "patient_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest"
+    ],
+    "cost": 0.00160461,
+    "seconds": 7.7
+   }
+  ]
+ },
+ {
+  "strategy": "judge-sonnet",
+  "orders": 60,
+  "gaps": 56,
+  "gaps_found": 55,
+  "false_alarms": 10,
+  "exact_orders": 49,
+  "incomplete_orders": 34,
+  "wrongly_cleared": 0,
+  "complete_orders": 26,
+  "wrongly_held": 3,
+  "cost_per_order": 0.012110453333333333,
+  "median_seconds": 2.24,
+  "rows": [
+   {
+    "id": "heldout-000",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok insulin",
+     "heavy fax"
+    ],
+    "cost": 0.0117285,
+    "seconds": 3.01
+   },
+   {
+    "id": "heldout-001",
+    "want": [],
+    "got": [
+     "patient_id"
+    ],
+    "missed": [],
+    "extra": [
+     "patient_id"
+    ],
+    "notes": [
+     "mbi_only",
+     "heavy fax"
+    ],
+    "cost": 0.0158645,
+    "seconds": 3.19
+   },
+   {
+    "id": "heldout-002",
+    "want": [
+     "item",
+     "oxy_test",
+     "signature"
+    ],
+    "got": [
+     "item",
+     "oxy_test",
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "border_no_cond",
+     "signature on_file",
+     "heavy fax"
+    ],
+    "cost": 0.0159245,
+    "seconds": 3.21
+   },
+   {
+    "id": "heldout-003",
+    "want": [
+     "item",
+     "order_date"
+    ],
+    "got": [
+     "item",
+     "order_date",
+     "patient_id"
+    ],
+    "missed": [],
+    "extra": [
+     "patient_id"
+    ],
+    "notes": [
+     "mbi_only",
+     "ok lows",
+     "heavy fax"
+    ],
+    "cost": 0.0118385,
+    "seconds": 3.09
+   },
+   {
+    "id": "heldout-004",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mbi_only"
+    ],
+    "cost": 0.0178145,
+    "seconds": 4.31
+   },
+   {
+    "id": "heldout-005",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "exercise_ok",
+     "heavy fax"
+    ],
+    "cost": 0.0158145,
+    "seconds": 3.18
+   },
+   {
+    "id": "heldout-006",
+    "want": [
+     "item"
+    ],
+    "got": [
+     "item"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "ok severe"
+    ],
+    "cost": 0.0117485,
+    "seconds": 3.02
+   },
+   {
+    "id": "heldout-007",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok mild with symptoms",
+     "heavy fax"
+    ],
+    "cost": 0.0188745,
+    "seconds": 5.34
+   },
+   {
+    "id": "heldout-008",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest",
+     "heavy fax"
+    ],
+    "cost": 0.0125481,
+    "seconds": 2.24
+   },
+   {
+    "id": "heldout-009",
+    "want": [
+     "cgm_need"
+    ],
+    "got": [
+     "cgm_need",
+     "cgm_visit"
+    ],
+    "missed": [],
+    "extra": [
+     "cgm_visit"
+    ],
+    "notes": [
+     "video_visit",
+     "lows_no_change",
+     "heavy fax"
+    ],
+    "cost": 0.0085921,
+    "seconds": 2.03
+   },
+   {
+    "id": "heldout-010",
+    "want": [
+     "cpap_study",
+     "signature"
+    ],
+    "got": [
+     "cpap_study",
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "too_low",
+     "signature stamp",
+     "heavy fax"
+    ],
+    "cost": 0.012638100000000001,
+    "seconds": 2.7
+   },
+   {
+    "id": "heldout-011",
+    "want": [
+     "oxy_tester"
+    ],
+    "got": [
+     "oxy_tester"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest"
+    ],
+    "cost": 0.0126181,
+    "seconds": 2.0
+   },
+   {
+    "id": "heldout-012",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok insulin",
+     "heavy fax"
+    ],
+    "cost": 0.0095821,
+    "seconds": 2.59
+   },
+   {
+    "id": "heldout-013",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "ok mild with symptoms"
+    ],
+    "cost": 0.0148181,
+    "seconds": 3.62
+   },
+   {
+    "id": "heldout-014",
+    "want": [
+     "patient_id"
+    ],
+    "got": [
+     "patient_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest",
+     "heavy fax"
+    ],
+    "cost": 0.012598100000000001,
+    "seconds": 2.21
+   },
+   {
+    "id": "heldout-015",
+    "want": [
+     "patient_id"
+    ],
+    "got": [
+     "patient_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "ok insulin",
+     "heavy fax"
+    ],
+    "cost": 0.0085121,
+    "seconds": 2.11
+   },
+   {
+    "id": "heldout-016",
+    "want": [
+     "cpap_eval",
+     "patient_id"
+    ],
+    "got": [
+     "cpap_eval",
+     "patient_id",
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [
+     "practitioner_id"
+    ],
+    "notes": [
+     "npi_only"
+    ],
+    "cost": 0.0147581,
+    "seconds": 3.94
+   },
+   {
+    "id": "heldout-017",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "exercise_ok",
+     "heavy fax"
+    ],
+    "cost": 0.0125481,
+    "seconds": 2.16
+   },
+   {
+    "id": "heldout-018",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "ok severe",
+     "heavy fax"
+    ],
+    "cost": 0.0084621,
+    "seconds": 1.95
+   },
+   {
+    "id": "heldout-019",
+    "want": [
+     "signature"
+    ],
+    "got": [
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "signature stamp"
+    ],
+    "cost": 0.0125781,
+    "seconds": 2.27
+   },
+   {
+    "id": "heldout-020",
+    "want": [
+     "item",
+     "practitioner_id"
+    ],
+    "got": [
+     "item",
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest",
+     "heavy fax"
+    ],
+    "cost": 0.012638100000000001,
+    "seconds": 2.25
+   },
+   {
+    "id": "heldout-021",
+    "want": [
+     "cgm_diabetes",
+     "cgm_need"
+    ],
+    "got": [
+     "cgm_diabetes",
+     "cgm_need"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mbi_only",
+     "prediabetes",
+     "oral_none",
+     "heavy fax"
+    ],
+    "cost": 0.0103921,
+    "seconds": 3.93
+   },
+   {
+    "id": "heldout-022",
+    "want": [
+     "item",
+     "practitioner_id"
+    ],
+    "got": [
+     "item",
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [],
+    "cost": 0.012638100000000001,
+    "seconds": 2.25
+   },
+   {
+    "id": "heldout-023",
+    "want": [
+     "same_patient"
+    ],
+    "got": [
+     "same_patient"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "exercise_ok"
+    ],
+    "cost": 0.014808100000000001,
+    "seconds": 3.58
+   },
+   {
+    "id": "heldout-024",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok lows",
+     "heavy fax"
+    ],
+    "cost": 0.0084621,
+    "seconds": 1.9
+   },
+   {
+    "id": "heldout-025",
+    "want": [
+     "cpap_eval",
+     "practitioner_id"
+    ],
+    "got": [
+     "cpap_eval",
+     "patient_id",
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [
+     "patient_id"
+    ],
+    "notes": [
+     "mbi_only"
+    ],
+    "cost": 0.0127381,
+    "seconds": 2.17
+   },
+   {
+    "id": "heldout-026",
+    "want": [
+     "item",
+     "same_patient",
+     "signature"
+    ],
+    "got": [
+     "item",
+     "same_patient",
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "border_ok",
+     "signature on_file"
+    ],
+    "cost": 0.0126481,
+    "seconds": 2.25
+   },
+   {
+    "id": "heldout-027",
+    "want": [
+     "order_date"
+    ],
+    "got": [
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "ok insulin",
+     "heavy fax"
+    ],
+    "cost": 0.0085021,
+    "seconds": 2.04
+   },
+   {
+    "id": "heldout-028",
+    "want": [
+     "item",
+     "order_date"
+    ],
+    "got": [
+     "order_date"
+    ],
+    "missed": [
+     "item"
+    ],
+    "extra": [],
+    "notes": [
+     "npi_only"
+    ],
+    "cost": 0.0125881,
+    "seconds": 1.98
+   },
+   {
+    "id": "heldout-029",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mbi_only",
+     "rest"
+    ],
+    "cost": 0.0141181,
+    "seconds": 3.21
+   },
+   {
+    "id": "heldout-030",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "ok lows",
+     "heavy fax"
+    ],
+    "cost": 0.0084621,
+    "seconds": 2.44
+   },
+   {
+    "id": "heldout-031",
+    "want": [
+     "order_date"
+    ],
+    "got": [
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "heavy fax"
+    ],
+    "cost": 0.0125881,
+    "seconds": 1.96
+   },
+   {
+    "id": "heldout-032",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest"
+    ],
+    "cost": 0.0125481,
+    "seconds": 1.99
+   },
+   {
+    "id": "heldout-033",
+    "want": [
+     "item",
+     "patient_id",
+     "practitioner_id"
+    ],
+    "got": [
+     "item",
+     "patient_id",
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "ok severe"
+    ],
+    "cost": 0.0086021,
+    "seconds": 1.81
+   },
+   {
+    "id": "heldout-034",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok mild with symptoms",
+     "heavy fax"
+    ],
+    "cost": 0.0154181,
+    "seconds": 3.87
+   },
+   {
+    "id": "heldout-035",
+    "want": [
+     "oxy_test",
+     "oxy_tester",
+     "same_patient"
+    ],
+    "got": [
+     "oxy_test",
+     "oxy_tester",
+     "same_patient"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "too_high"
+    ],
+    "cost": 0.012728100000000001,
+    "seconds": 2.37
+   },
+   {
+    "id": "heldout-036",
+    "want": [
+     "order_date"
+    ],
+    "got": [
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok severe",
+     "heavy fax"
+    ],
+    "cost": 0.0085021,
+    "seconds": 1.94
+   },
+   {
+    "id": "heldout-037",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [],
+    "cost": 0.0125481,
+    "seconds": 1.44
+   },
+   {
+    "id": "heldout-038",
+    "want": [
+     "oxy_test",
+     "patient_id",
+     "signature"
+    ],
+    "got": [
+     "oxy_test",
+     "patient_id",
+     "signature"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "too_high",
+     "signature stamp",
+     "heavy fax"
+    ],
+    "cost": 0.0126881,
+    "seconds": 2.18
+   },
+   {
+    "id": "heldout-039",
+    "want": [
+     "order_date"
+    ],
+    "got": [
+     "order_date"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "ok lows"
+    ],
+    "cost": 0.0085021,
+    "seconds": 2.02
+   },
+   {
+    "id": "heldout-040",
+    "want": [
+     "same_patient"
+    ],
+    "got": [
+     "same_patient"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [],
+    "cost": 0.012598100000000001,
+    "seconds": 1.99
+   },
+   {
+    "id": "heldout-041",
+    "want": [
+     "practitioner_id"
+    ],
+    "got": [
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest"
+    ],
+    "cost": 0.0126181,
+    "seconds": 2.21
+   },
+   {
+    "id": "heldout-042",
+    "want": [
+     "practitioner_id"
+    ],
+    "got": [
+     "cgm_visit",
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [
+     "cgm_visit"
+    ],
+    "notes": [
+     "ok lows"
+    ],
+    "cost": 0.0086021,
+    "seconds": 2.02
+   },
+   {
+    "id": "heldout-043",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [],
+    "cost": 0.0125481,
+    "seconds": 2.14
+   },
+   {
+    "id": "heldout-044",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest",
+     "heavy fax"
+    ],
+    "cost": 0.0125481,
+    "seconds": 3.26
+   },
+   {
+    "id": "heldout-045",
+    "want": [
+     "item"
+    ],
+    "got": [
+     "item",
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [
+     "practitioner_id"
+    ],
+    "notes": [
+     "npi_only",
+     "ok lows",
+     "heavy fax"
+    ],
+    "cost": 0.0085521,
+    "seconds": 3.32
+   },
+   {
+    "id": "heldout-046",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "heavy fax"
+    ],
+    "cost": 0.0125481,
+    "seconds": 2.34
+   },
+   {
+    "id": "heldout-047",
+    "want": [
+     "practitioner_id"
+    ],
+    "got": [
+     "practitioner_id",
+     "signature"
+    ],
+    "missed": [],
+    "extra": [
+     "signature"
+    ],
+    "notes": [
+     "border_ok"
+    ],
+    "cost": 0.0126481,
+    "seconds": 2.05
+   },
+   {
+    "id": "heldout-048",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok insulin",
+     "heavy fax"
+    ],
+    "cost": 0.0084621,
+    "seconds": 2.07
+   },
+   {
+    "id": "heldout-049",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "heavy fax"
+    ],
+    "cost": 0.0125481,
+    "seconds": 1.49
+   },
+   {
+    "id": "heldout-050",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "exercise_ok",
+     "heavy fax"
+    ],
+    "cost": 0.0143481,
+    "seconds": 3.42
+   },
+   {
+    "id": "heldout-051",
+    "want": [
+     "cgm_need"
+    ],
+    "got": [
+     "cgm_need"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "oral"
+    ],
+    "cost": 0.008522100000000001,
+    "seconds": 1.86
+   },
+   {
+    "id": "heldout-052",
+    "want": [
+     "cpap_eval"
+    ],
+    "got": [
+     "cpap_eval"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mbi_only",
+     "ok mild with symptoms",
+     "heavy fax"
+    ],
+    "cost": 0.0160581,
+    "seconds": 4.36
+   },
+   {
+    "id": "heldout-053",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "npi_only",
+     "rest",
+     "heavy fax"
+    ],
+    "cost": 0.0125481,
+    "seconds": 2.19
+   },
+   {
+    "id": "heldout-054",
+    "want": [
+     "item"
+    ],
+    "got": [
+     "item"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "ok lows",
+     "heavy fax"
+    ],
+    "cost": 0.0104221,
+    "seconds": 3.22
+   },
+   {
+    "id": "heldout-055",
+    "want": [],
+    "got": [
+     "cpap_study"
+    ],
+    "missed": [],
+    "extra": [
+     "cpap_study"
+    ],
+    "notes": [
+     "ok mild with symptoms"
+    ],
+    "cost": 0.0126081,
+    "seconds": 2.11
+   },
+   {
+    "id": "heldout-056",
+    "want": [],
+    "got": [
+     "practitioner_id"
+    ],
+    "missed": [],
+    "extra": [
+     "practitioner_id"
+    ],
+    "notes": [
+     "npi_only",
+     "rest"
+    ],
+    "cost": 0.0126181,
+    "seconds": 2.11
+   },
+   {
+    "id": "heldout-057",
+    "want": [],
+    "got": [],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "video_visit",
+     "ok severe",
+     "heavy fax"
+    ],
+    "cost": 0.0084621,
+    "seconds": 1.89
+   },
+   {
+    "id": "heldout-058",
+    "want": [
+     "cpap_eval",
+     "cpap_study",
+     "same_patient"
+    ],
+    "got": [
+     "cpap_eval",
+     "cpap_study",
+     "same_patient"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "mild_no_sx"
+    ],
+    "cost": 0.012728100000000001,
+    "seconds": 2.24
+   },
+   {
+    "id": "heldout-059",
+    "want": [
+     "item",
+     "order_date",
+     "patient_id"
+    ],
+    "got": [
+     "item",
+     "order_date",
+     "patient_id"
+    ],
+    "missed": [],
+    "extra": [],
+    "notes": [
+     "rest"
+    ],
+    "cost": 0.0126581,
+    "seconds": 2.22
+   }
+  ]
+ }
+]
